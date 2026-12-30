@@ -1,1 +1,1664 @@
-{}
+{
+  "https://account.qbraid.com/hackathons/2026/quantum-applications": {
+    "title": "2026 Quantum Applications Hackathon for Startups",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://agentcommunity.org/goalcup": {
+    "title": "Goalcup: A One-Prompt Hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ahptour.com/blog/welcome-to-the-tour": {
+    "title": "Welcome to the tour (AHP tour that is, Association of Hackathon Professionals)",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://arcan-fe.com/2026/10/21/arcan-fall-hackathon-report": {
+    "title": "Arcan Fall Hackathon Report",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://boathackathon.com": {
+    "title": "Boat Hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://btcpp.dev/seoul/hackathon/projects/33249dbf-181b-4cc6-9074-1a742f71cb60": {
+    "title": "Bitcoin++ privacy hackathon winner: BlackIce, distributed frost silent payments",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://challenge.timenet.ai": {
+    "title": "TimeNet challenge: An online hackathon for time-series AI",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://cloud9.devpost.com": {
+    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://code-for-humanity.devpost.com": {
+    "title": "Code for Humanity",
+    "platform": "Devpost",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://cognizant-agenticweb.devpost.com": {
+    "title": "Open Agentic Web Challenge",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://comfy.org/open-source-higgsfield": {
+    "title": "Comfy hackathon: open-source Higgsfield's platform",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17": {
+    "title": "Speaking Fast and Slow",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://convergence2027.devfolio.co": {
+    "title": "Convergence-1.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/alook_ai/seven-opencode-alternatives-in-2026-shared-rooms-native-clis-and-local-agents-44l4": {
+    "title": "Seven OpenCode Alternatives in 2026: Shared Rooms, Native CLIs, and Local Agents",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/bawsi99/five-days-of-building-bhav-the-final-demo-4an5": {
+    "title": "Five days of building Bhav: the final demo",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/cussen_qafar_14692865ef95/excited-to-join-the-dev-new-year-challenge-4eo0": {
+    "title": "Excited to Join the DEV New Year Challenge!",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/developerz-ai/what-happens-when-an-ai-agent-tries-to-write-to-your-database-1cn6": {
+    "title": "What happens when an AI agent tries to write to your database",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/existsrarely/building-delivia-route-matched-food-delivery-for-people-who-are-still-moving-1d4c": {
+    "title": "Building Delivia: route-matched food delivery for people who are still moving",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/flangehub/open-source-asme-b165-pressure-temperature-rating-dataset-csv-for-astm-a105-f316l-piping-535i": {
+    "title": "Open-Source ASME B16.5 Pressure-Temperature Rating Dataset (CSV) for ASTM A105 & F316L Piping Calculators",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/frpboy/i-built-an-endpoint-racer-in-blood-the-opencode-teams-agent-first-language-5c7o": {
+    "title": "I built an endpoint racer in Blood, the OpenCode team's agent-first language",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/itsjustmatrix/aangan-turning-handwritten-recipes-family-voice-notes-into-reasons-to-call-home-3228": {
+    "title": "Aangan — Turning Handwritten Recipes & Family Voice Notes into Reasons to Call Home (#SarvamYearEndHackathon)",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/krishnasai_allu/building-karyaflow-ai-day-5-from-multilingual-ai-planning-to-a-live-agentic-productivity-platform-1702": {
+    "title": "Building KaryaFlow AI — Day 5: From Multilingual AI Planning to a Live Agentic Productivity Platform",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/mayank_singh_io/hackerrank-orchestrate-december-2026-engineering-an-ai-agent-for-budget-decisions-4hk9": {
+    "title": "HackerRank Orchestrate December 2026: Engineering an AI Agent for Budget Decisions",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/mobil3/cuanto-cuesta-patrocinar-un-hackathon-rangos-en-mxn-por-nivel-56ik": {
+    "title": "Cuánto cuesta patrocinar un hackathon: rangos en MXN por nivel",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/mohammad_rois_hadian/-2m7c": {
+    "title": "[Boost]",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/nemoryoliver/open-source-ai-agent-sandboxing-isolation-benchmark-2027-28ln": {
+    "title": "Open-Source AI Agent Sandboxing & Isolation Benchmark (2027)",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/rowline_data/my-rules-missed-16-real-application-questions-one-of-them-just-says-please-select-one-of-the-2j9c": {
+    "title": "My rules missed 16 real application questions. One of them just says \"Please select one of the following\"",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/ryan_fernandes_ee6955ee2a/shipping-mitra-a-swift-notch-assistant-powered-by-sarvam-built-in-6-days-19nl": {
+    "title": "Shipping Mitra: a Swift notch assistant powered by Sarvam, built in 6 days",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/saideepthi22/five-days-of-building-logictwins-ai-43j0": {
+    "title": "Five Days of Building LogicTwins AI",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/srishti_pandey_18fdfe4cdf/5-days-one-stray-many-clips-replayed-i-learned-to-test-a-voice-by-listening-to-it-258h": {
+    "title": "5 days. One stray \"<\". Many clips replayed. I learned to test a voice by listening to it. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/srishti_pandey_18fdfe4cdf/same-text-10-15-mg-v3-read-a-range-the-v4-voices-read-digits-i-listened-to-9-voices-2og": {
+    "title": "Same text: 10-15 mg v3 read a range. The v4 voices read digits. I listened to 9 voices. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/srishti_pandey_18fdfe4cdf/what-you-type-isnt-always-what-a-voice-says-i-built-anomaly-to-find-where-sarvamai-3i2b": {
+    "title": "What you type isn't always what a voice says. I built Anomaly to find where. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/victor1890/my-ai-english-teacher-forgot-who-she-was-after-one-minute-1g8f": {
+    "title": "My AI English Teacher Forgot Who She Was After One Minute",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/victor_hugo_a07c85ac09eea/opencode-conheca-o-agente-de-codificacao-de-codigo-aberto-3fhm": {
+    "title": "OpenCode: Conheça o Agente de Codificação de Código Aberto",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/wsswyy1/which-receipt-amount-should-ai-enter-a-two-way-check-using-discount-and-change-pnh": {
+    "title": "Which receipt amount should AI enter? A two-way check using discount and change",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/wwwjangwoncom/nol-eater-v320-rc1-1184ms-746ms-and-python-still-beat-my-rust-lol-2caa": {
+    "title": "NOL-EATER v3.2.0-rc.1: 1184ms -> 7.46ms (and Python still beat my Rust lol)",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/ylemoncoder/your-docs-your-index-self-host-ragflow-for-a-rag-knowledge-base-with-citations-3p0l": {
+    "title": "Your Docs, Your Index: Self-Host RAGFlow for a RAG Knowledge Base With Citations",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://devnexus-3.devfolio.co": {
+    "title": "DevNexus Vidisha",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/algobharat-regional-hack": {
+    "title": "Algorand Ongoing 1 day left 93 AlgoBharat Regional Hackathons Virtual Algorand Web3 Blockchain Crypto ai agentic commerce x402 payments Algo",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/bytex-trading-engine": {
+    "title": "Bytex Ongoing 7 days left 319 Bytex Open-Source Trading Engine Hackathon Virtual Open Source Trading Crypto Backtesting Quant Good First Iss",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/coinmarketcap-api-202611": {
+    "title": "CoinMarketCap Ended 147 Build with CMC: API Hackathon (Plushie) Virtual API Crypto CMC CoinMarketCap BuildwithCMC CoinMarketCap API API CMC ",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/delphi-agent-competition2": {
+    "title": "Gensyn Winner Announced 🏅 Agent Arena Competition: Evidence Mining Virtual AI Agents Prediction Markets Blockchain forecasting Delphi Gensyn",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/even-realities": {
+    "title": "TVM Ventures Winner Announced 🏅 398 Heads Up: Even Realities Hackathon by TVM Ventures & Daos Hub Virtual Telegram Messaging AI DeFi Trading",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/gnome-tavern": {
+    "title": "Gnoland Winner Announced 🏅 964 Gnome Tavern Hackathon | Gno.land Virtual Go Blockchain Smart Contracts Layer 1 dApps AI DeFi Social Gno.land",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/hack-on-vibe-2026-11": {
+    "title": "HackOnVibe_com Ended HackOnVibe November 2026: Build a Product That Spreads Virtual AI GitHub 🏆 Prize Pool 100 USD",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/hskchainindia": {
+    "title": "HSK Chain Winner Announced 🏅 83 HSK Chain Horizon Hackathon · India Mumbai, Mahārāshtra, India HSP DeFi AI Horizon Hackathon Web3 HSK Chain ",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/hskchainseoul": {
+    "title": "HSK Chain Ended 232 HSK Chain Horizon Hackathon · Seoul Seoul, South Korea HSP DeFi AI Horizon Hackathon Web3 HSK Chain HSP HSK Chain 🏆 Priz",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/jrpg-crypto-browser-game-jam": {
+    "title": "JRPG Winner Announced 🏅 4 JRPG Crypto Browser Games Jam Virtual Gaming Web3 Game Jam Browser Games Crypto Games Web3 Any Engine Three.js HTM",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/lnmhacks9": {
+    "title": "LNMHacks Pre-registration 23 days left LNMHacks 9.0 Jaipur, Rājasthān, India Blockchain AI AI x Web3 Voice AI Smart Healthcare Blockchain Ar",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/mozilla-devs-wilding": {
+    "title": "Mozilla Winner Announced 🏅 98 Mozilla Otari Hackathon - Devs Wilding Online! Virtual open source ai llm gateway open source ai llm online Op",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/mozilla-jam-sesh-1": {
+    "title": "Mozilla Winner Announced 🏅 31 Mozilla Otari Hackathon - Developers Wilding Jam Sesh #1! Virtual ai open source ai local ai open source open ",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/reactive-omni-buildathon": {
+    "title": "Reactive Network Ended 494 Reactive Omni Buildathon Virtual Reactive Network DeFi Cross-chain AI Automation Solidity Base Unichain Reactive ",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/satnav": {
+    "title": "SATNAV AFRICA JPO Upcoming 15 days left GNSS 4 for Space Applications in Africa (G4-SAA) Virtual GNSS Space Technologies Rural-Urban Divide ",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/solieum-testnet-bounty": {
+    "title": "Solieum Pre-registration 6 days left Solieum - Solana Layer2 Testnet Builder Bounty Virtual Blockchain Layer 2 Developer Tools Testnet Solan",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/sshackerteam": {
+    "title": "M/s SS HACKER TEAM Pre-registration 86 days left Cybersecurity & AI Global Challenge 2.0 (2027) Virtual Cybersecurity AI Machine Learning Et",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/stellar-hacks-full-orbit": {
+    "title": "Stellar Development Foundation Extended 2 days left 1968 Stellar Hacks: Full Orbit Virtual Blockchain Soroban Rust DeFi Payments Stablecoins",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/t3-build-scale-grant": {
+    "title": "Terminal 3 Ended Terminal 3 Build+Scale Agent Micro Grant Virtual ai governance trust security privacy enterprise agent agentic Rust WASM Ja",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/visionpsy": {
+    "title": "Tether Pre-registration 12 days left VisionPsy Hackathon: Build Agents That See Virtual AI computer vision agents computer use fine-tuning L",
+    "platform": "DoraHacks",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://doubleslash5.devfolio.co": {
+    "title": "doubleSlash 5.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://electrothon-9.devfolio.co": {
+    "title": "Electrothon 9.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/agenticmarkets": {
+    "title": "Agentic Markets",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/cannes2027": {
+    "title": "ETHGlobal Cannes 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/cowork-with-ethglobal-in-barcelona-with-eth-spain-rxpyf": {
+    "title": "Cowork with ETHGlobal in Barcelona with ETH Spain",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/ethconf-nyc-loop-and-line-activation-nn1ic": {
+    "title": "ETHConf + NYC - Loop and Line Activation",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/ethglobal-happy-hour-rabat-with-inpt-blockchain-club-w79up": {
+    "title": "ETHGlobal Happy Hour Rabat with INPT Blockchain Club July",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/ethonline2026": {
+    "title": "ETHOnline 2026",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/lisbon2026": {
+    "title": "ETHGlobal Lisbon 2026",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/lisbon2027": {
+    "title": "ETHGlobal Lisbon 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/mumbai": {
+    "title": "ETHGlobal Mumbai",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/newyork2026": {
+    "title": "ETHGlobal New York 2026",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/newyork2027": {
+    "title": "ETHGlobal New York 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/openagents": {
+    "title": "Open Agents",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/pragma-cannes2027": {
+    "title": "Pragma Cannes 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/pragma-lisbon2026": {
+    "title": "Pragma Lisbon 2026",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/pragma-lisbon2027": {
+    "title": "Pragma Lisbon 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/pragma-mumbai": {
+    "title": "Pragma Mumbai",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/pragma-tokyo2026": {
+    "title": "Pragma Tokyo 2026",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/pragma-tokyo2027": {
+    "title": "Pragma Tokyo 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/tokyo2026": {
+    "title": "ETHGlobal Tokyo 2026",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://ethglobal.com/events/tokyo2027": {
+    "title": "ETHGlobal Tokyo 2027",
+    "platform": "ETHGlobal",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://fellowship.mlh.io#status-db26d62623": {
+    "title": "MLH Fellowship — Status Update",
+    "platform": "MLH Fellowship",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://flat-hack.devfolio.co": {
+    "title": "Flat Hack",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://github.com/lk-nyoka/open-counter": {
+    "title": "Open Counter: book a small business by talking – Amazon Developer Hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://goa-buildathon.devfolio.co": {
+    "title": "GOA BUILDATHON 27",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hack-1736.devfolio.co": {
+    "title": "HACK 6.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hack-mas.devfolio.co": {
+    "title": "hack-mas",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hack-nexus.devfolio.co": {
+    "title": "Hack Nexus 2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hack.synteq.app": {
+    "title": "Show HN: Synteq hackathon is giving out a flamethrower, 1/2 a cow, a DGX Spark",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/184314-sci-fi-contest": {
+    "title": "11.4k 103 7 Design something sci-fi themed, from cosplay or props, to robots or communicators.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/184555-supplyframe-designlab-2022-hackaday-prize": {
+    "title": "26.7k 199 6 A global hardware design challenge focused on widespread and impactful innovation.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/185414-odd-inputs-and-peculiar-peripherals": {
+    "title": "9.5k 103 9 Build your strangest, fanciest, flashiest, or most custom computer peripherals. Wired or wireless, weird or wonderful, we want to",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/186672-2022-cyberdeck-contest": {
+    "title": "22.5k 307 24 It’s going to have some computing power, a display, and probably a keyboard. Unless you’ve already gotten the Chiba nerve-splic",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/188273-2022-fpv-contest": {
+    "title": "9.9k 118 5 There are a lot of places you can go in person, but for all the rest, there is FPV.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/189286-2023-hackadayio-low-power-challenge": {
+    "title": "12k 118 3 Bring your best low power ideas.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/190152-supplyframe-designlab-2023-hackaday-prize": {
+    "title": "58.5k 177 29 10 years of innovation...how will you change the world?",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/190312-op-amp-challenge": {
+    "title": "14.1k 126 2 We might be living in the digital age, but we want you to get your analog on!",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/191511-cyberdeck-2023": {
+    "title": "17.2k 148 18 Calling All Console Cowboys!",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/192763-2023-halloween-contest-on-hackaday": {
+    "title": "9.9k 68 10 Trick or Treat, It's Time to Hack Halloween!",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/194809-home-sweet-home-automation": {
+    "title": "12.5k 120 4 Home is Where the Hacks Are",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/195949-2024-business-card-contest": {
+    "title": "16.8k 174 11 All about hacks you can fit on a business card!",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/196871-tiny-games-challenge": {
+    "title": "14.2k 128 14 The Tiny Games challenge invites you to have the most fun with the most minimal setup.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/197237-supercon-8-add-on-contest": {
+    "title": "15.5k 61 11 Enter the 2024 Supercon Add On (SAO) challenge!",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/202866-2025-pet-hacks-challenge": {
+    "title": "15.2k 165 13 This challenge is all about the projects inspired by your favorite animal friends!",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/203248-one-hertz-challenge": {
+    "title": "23.3k 163 11 One second, sixty of them in a minute, 31 million in a year. For this challenge, design a device where something happens once p",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/204037-component-abuse-challenge": {
+    "title": "31.6k 126 3 The Component Abuse Challenge celebrates the use of LEDs as photosensors, capacitors as microphones, and resistors as heat sourc",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/205085-green-powered-challenge": {
+    "title": "7.3k 122 4 The Green Powered challenge asks you to show us your creations that can run on the power they can get out of the world around the",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/205780-frikkin-lasers-challenge": {
+    "title": "4.2k 82 6 Projects that use lasers, or projects to build lasers. Point is: lasers.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackaday.io/contest/206399-retrocomputing-contest": {
+    "title": "9k 116 15 Now’s the chance to put your retrocomputer project up for all to see.",
+    "platform": "Hackaday",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://hackthefashion-global-26.devpost.com": {
+    "title": "HackTheFashion Global'26",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://horizonfest2027.devfolio.co": {
+    "title": "HorizonFest 2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://incursion-of-coders-hackathon-hour.devfolio.co": {
+    "title": "Incursion of Coders -Hackathon (8 Hour)",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://innerve-11.devfolio.co": {
+    "title": "Innerve 11.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://innovateindia.mygov.in#status-bca314df9e": {
+    "title": "MyGov / Innovate India — Status Update",
+    "platform": "MyGov / Innovate India",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://learn-specs.devpost.com": {
+    "title": "Learn AR with SPECS",
+    "platform": "Devpost",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://makeathon-9.devfolio.co": {
+    "title": "Makeathon 9.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://mentorship.lfx.linuxfoundation.org#status-fce4860996": {
+    "title": "LFX Mentorship — Status Update",
+    "platform": "LFX Mentorship",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://meta-hackathon.com": {
+    "title": "Show HN: MetaArena – Compare & Rank 5,353 Meta Global AI Hackathon Projects",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://minefesto2k27.devfolio.co": {
+    "title": "Minefesto 2K27",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://mobilecode.ai/hackathon": {
+    "title": "Hackathon: Build an iOS app in 1 hour, $1k in AI credits",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://nebiusaibuilderhackathon.devpost.com": {
+    "title": "Nebius AI Builder Hackathon",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSUUxRkJJMHNmWC1VUlJNLUR0cWFfNDJoRzF2SVYxemFweW5TSDkyVk50M2lyWlY3MkszWkxDb2ZlTG5fQTA1SndxRmNoNUIzS0pROGV6MjZueS11bWY5d3VPQTNnQlpoQVNhX0IxeWp3R05yb0d3YnlzNEJlUkkwc29JNFRWTlhKdTFOcHQtaWM2cm91b0haVTFPbUVxX0FZd19GUVNScFlQa3lOa2tlVDJvOWI3cEN2REJUTm01WU9BR1NlaHU5SGJ2Xy1wOTFGaHRz": {
+    "title": "NIELIT Hosts National Cybersecurity Conference; Launches Digital Tools and AI Hackathon - APAC Media",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYzBEa3gwZERKQ1NKN3o0SW41REotelA0S3BvSjAtYk1UWGRicVRpTWRkb2xQUDVtTmhMcTZQRXlMYnRmOEtZLVdCREVWVGVwRWx0QWRHUUI2RHdYQnpGbGswRmtaMXpiTjhETzhKRmxJb3FKR1FLSTAxWVJ4X1RTSTB0Mld6VEhNODBRSjRBa3NQWEd2OFBrWGZPRGt2RXpEaTlvTVdDRFZDbGZzTXQ4QjBFRzJaUEUtMUQtSGVuMFBFMXVJeFN3M3lqNUdOWUhlYlFYRnB4d3jSAd4BQVVfeXFMUFRPUEFSemdBT0FXTHBpZlRlRmhpWnZmeWZBVXhJcEQ0blVMSnoxMTZuTmV6S2pYandURTFKd24xek4yb1otNUVaR1d1ZlYxS1RKTHRJWWpJd1dCcGRPd0pDeDZHdEpNV214SXV6QzVFUUxPaGhZMWxBU3M2WEVjMUtmeXNvRnNlQjhvcEI5bVFjYU1tNWhRRUtsbXdzNEVpQ3RwN0VwcW00QXE0TWdLQ0d2T2wybWpoLXFTaXVGVVB1LUNzVkpfZWpCNi16LVY0UHlWaWVqNjZZTU1SY2Vn": {
+    "title": "IIT Tirupati Sole Indian Academic Partner In Canada-India AI hackathon - Deccan Chronicle",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNmZNeGlyNnUtNXNwMHhjRF9xWEk5NXBRb3c5LU1TVGFDcTBUN0JUdjNFZERTUmpJTVgzejJzZGVtVzU5UzE4RHNnUUMxcEN0ZWk4Q3Z2d2ZsdERCRDV3MWNHYUlCY3hHU2E5VVJjQ1dyaVFmNVRWOVhFUExBTXlPMl9hV2FodmtmRnRYV0dWRXY2UWttTVo4SHQtanFoT2RGSGxvQWcxTmtjNk5SLTg3bjNZYmRjbklVVHljb0NENXkzeDlEcjBYVDkxZ1ZDX0pHa2lNcktndGJPeGpo": {
+    "title": "The AI Hackathon at Harvard Law School Executive Education - Harvard Law School",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdVdkR0RjZDg3cWtjVXNfYndFS1JwSmpvYnYzUE1RS0hKejNmTUMzNXVwaG5oT296QUFCSms2VVc0NHM5OTJkX3FQTEVoMUNzZlkzLTFOcjhPRnRBMFBxV3RUUG1icFI5dHE1M01fV09lZEQ3NlZfREt5Z1VZYlpDOVhuNzhSZVhIdzF2RU9HS1BXYTNnWXI1MVo1NE1uNnJWTDY2X0FmSncyajZ4cnpJUzlSRFFFSlROUGpGZXF5QjgtbVJIZDBmXzJIczRqLVZVMkwxZmcxeHh4VzQ1Tmc": {
+    "title": "Hack2Skill, Yourstory launches voice AI hackathon with Rs 8 lakh prize pool in collaboration with Google Cloud India - YourStory.com",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZOFJfcjNjV2JrWHNZYlhiZFZWV1R6dzdxMjlYR2RnTVo3cWVGWnRXRGhLQllINW1LMktsV2o4ZmtGUG9ROURSYzlTemhId3BVZHFRZQ": {
+    "title": "Building Teen Mania Bench at the Vals AI Hackathon: How Chatbots Respond to Teen Mania - Vals AI",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwZDFrdWR5MmVZanl5NXdKT1dySFFzTVlmWkRlWUwzS2FXbnFZUDFKSnRodXp4d0c2Q3RzY1ppZDZhdy1XUU1RVlBiRDduRjNWVmJTeWpzVVN2dlI2cTZSYm1xWFdWekNTWkluQ2tzSQ": {
+    "title": "Waterloo students shine at AI hackathon - University of Waterloo",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWRJN29NLV9Ed2RFN2swazhmS2ctdHFyd1Z6Y2xvNmx5RHRWOG1Vc1lrSUFmLXhIMnphaHRSN2pDdUNsa21lbGJTSnFVck5UNzBySlNDYjlGSDhkLW41TnRVNTFjVS1iMDZfS3l3TU93MHpDZnp4TVFtUmdncHRZVGpB": {
+    "title": "Waterloo talent delivers at the Canada-India AI Hackathon | Waterloo News - University of Waterloo",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbDhMR2xVX3VvdGotUU1rQWFfd0ZFb0NwOEVSNlZiTUhjcUU1VmQwZmdiSVVhd2tqbWxRYmxEb05QejFvelRDWDd0bUxEbWZWVlFqN0MyMDlZbnNSNmdISzJ6YnpCSktzUmprLU5FVnY3SF9EUDJfaWplaXhyMnBrQUF3": {
+    "title": "2026 GSOC Wheelchair Invitational - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUhUcHRYNGt4dk9pWkpJSlRySVZOdXp2TEpKZmQtZGkybWRUWlB6ajJmdWtVVHQ5emtaRXdtaE81R3loT2ROelRnRG9hVnN5OC1ZaEJWN2Y2U3Rla2VCaFZ0d2F0a2lHQmNCSWFfYmlmdV85RnV4UUFGd2w0Z25XY0s1Yk8": {
+    "title": "Decentralize AI Hackathon: First Round Winners Announced 🎉 - HackerNoon",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTVlIb3I3T1dPU1dGZlluZWRQRVJwa196dDZVTy13QU1QcVUxZk1EQUxjNkViYWdGV1NYSFJEZEl5SFlHVEpvVHAxTkpvOGhOSGZXVXhzVVhyMEYtSXJ5NVMxNk1JazloMEtrQkxpU1A0MUJPaTFvLVc0TjlqblpIM3R2OV82dw": {
+    "title": "Waterloo excels at the Canada-India AI Hackathon - University of Waterloo",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeG95V3dNSFFtMHBPZlIzeVNNOV9BaUMzNUQyYi1TMkNOMGJyb2w4QXpoMjg2VkRIczRUakR6RHQ4WW1LSzB2NGJSUFQtZWtrcHhyN1BWQUlEWDJDZ1ZLdlB3QUZUemxpYzdQamtVN3pCLTNWdnBLdkpITlBWaGcwU2lZVUZMNXpMZGN1M2pCMnhfYnRrY1p2WGFiVkJDUzZEbTVTNzQ0WnJCMU1QMmVSUmpRS1E2UG1ZWUZId1ROMnBZMDFYM3JlTC1PdlVwQlpmaG9KTnhySFZRQXFsRndrOTc3cmk5ZEluSkRoVUZjWV9hamJHbk9adm0zY1l0dlh3TWNSQUxUNUl1c1HSAZACQVVfeXFMT09hOUlzTkJJWGtLUUhJRlFlaVlHNEk0Y05VVHd4UjhqMS1QYUVMZUJ1SEd6UVprZEhFeXBhQ194YWhKYW5Lb2lmcjNOWUJtenVzYWRZc05kTW1pRm8yTU84QTVwZ002dVAwaWZwWV9mb2YwWTFiQ1dzSTJXUzd5QkVpNlJXYVlMTUZuQnhHZS1NcjFFN2xwRzM5UUpGTDdSeEY3SU9DeGpCaENic2NpX01wRGszcmlpejhYRWduaWctbjduNjZjWjJacHgtejdiVlJQcGVxS0NBS0hqb3otWUYwN3BOeE9jenptdXpLejNSN2FDRURaaEQ3cGhrbXFVMFREWEUwdW81dGZmRkkwcGg": {
+    "title": "Escape Velocity 2.0: EVOCS Engages 250+ Builders in Agentic AI Hackathon at ABES Engineering College - Business Standard",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGNUQWlmNmY1SDBuVTJ6YnEyTnFsQWdmTEdhdndQeDVUN2MxVnZnbWtnN0x0VDMyUW43Tnc1ajZHMGZURmMwNWNJbGNiSHQwYVpiVHNHajlfOXVFSXFfeWZQeTZBbGJNUVVDNWRDM011Vzh4eUZvOFlQZnhfNUlZT0RIVFJqaFNWOXE4Yg": {
+    "title": "GSoC 2026 Mentor Summit: Resilient OSS Communities - Google Open Source Blog",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGVwa2FYcXFPRVpIdEk4N25nTXYyemU3THlWSUV3UGduY1IwZkVlb2owR0phSmZweE1vZXNyNFlIY3BxY2RDRV92Z1BQaG5nSFgzcjVkZ2NXbDJ4TnhFZUZxWVphOVRSYlJfUkdZckhGb25PMy0xN3QtVGFvMFZUTDJRYk90QXRFdEVYaA": {
+    "title": "Saudi ministry opens January AI hackathon to private-sector staff - https://houseofsaud.com/",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY19ZM0QxMlFlMUFwZmdoQmVzNEFZTTVzN3FtcnExZUdYam5oVmpzenlTcmZHNFl1LVhoTmVGQkl0VDVmeThmRVhIYVg2ZTlYNVRyNUJCOEtlZDlFa1F4Wi1oRmNmM21PX1VFMlRldGpQTmIwem96Zk9YcUZ0TmdPTm5nNm9nRkM4aFh0VGxR": {
+    "title": "GSOC alters points structure for shootouts - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVphZWZVdjhsWVF3dks0V05kY2huSWZFckJ5X1VYWXE3V09Wc1BPU3BTV2pJOUlfWDNXTkM3TUJ0aXZ1S3BSN1lyeHlpbk1MOGkteUhtS3VCVDlUR09mSVlEZHpqcVVMc1R4cXl3RlpzMmhQWHB4M2NTQmh0azdXcFQweU5icS1uRmFxZ21adw": {
+    "title": "2026 GSOC Goldline Open: Friday's watch guide - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX0wzMU1PdFFmckNjMjFfeFVkc19rdWE2V3pVc3ZwMXZUQVhfZlM0RjZzYWdaSkg5YTZVRWVmdHIzMzRZaWtZUXNXUHRhcm9aUFJwYVhKZEE2Vk8wbm9ZVW1iSEl4WGRUOWF1LTVKaW80aDEtZ0J1Tkh4bUhMa3diMkpUMGwwZ1NWZzQ0dlQzMA": {
+    "title": "2026 GSOC Goldline Open: Sunday's watch guide - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd0Y5Q1MwWUFpTDZiSFd4QlBYeEpINXRHZHZudF9xM2Y4ZGJLTGx1d0dOcmRHVm1xbXhHV0NrTmdlb205Zms4eDZ4d2pSX09jTzZ3YmJhOTNlNW5hZGUxRDdXZVpqeHlDZVZEbm83WC1QTHlnZUdMbXNwUnEybVVITUtYWWk5bjBnM2hObDdDdk0": {
+    "title": "2026 GSOC Goldline Open: Tuesday's watch guide - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVE4xTm5XbkstZkdIT25rZGc5bXdFNHByN2VmUERSQUVqTkhkRGxBODBiaF9SeU1xcGtLMVdNcmNRZDZzZFR5bDN4SXh3aWViUGJScFdHXzNBZkZSbUhPWktrRVNyVERmRVFrWnJZWFpnek1haF81bEZ2YTdQenEzWF9sdUhwYzFxaVFCa25HaWM": {
+    "title": "amFOSS Shines Again: 4 Amrita Students Chosen for GSoC 2026 - Amrita Vishwa Vidyapeetham",
+    "platform": "Google News (OS Programs)",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3FaRmtteEJmX1VfaGtfUHJxZmYxVGtqSE1VTXRjYTAxWUtvdWVxXzkzRFhsRU9jUmxsUXBwOVl2QlFYYXZLT29wbk9pR2tlLVo5aVozcHFEOHZqaXNtZkV2eVIwR0IxMVFuUUlpcVVHODRWbGtSN25McTNLaVBDVVRnU2h1XzFTamQzMnQ5elBkZw": {
+    "title": "Collaborate, code, build: GSoC 2027 is here! - Google Open Source Blog",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbTZ3U0paX2pWQm5EeWxvY1d6XzRKTTYwbWhMSHJxd3ZxaHdSR1ZQU2dUbzBKc2x5YlM1WTdHOVhqUDhEZTFJRV9YUmhSOTlUeGFtd29FbzdYamJ3RmdYcWNtQkY1UVZ1aFpVU2NfcWkxUm0zcl9vc1RhS1FjVUR4QWNvVkJuS2xZYURHdGNwQ1A5Zw": {
+    "title": "2026 GSOC Goldline Open: Thursday's watch guide - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTU1EZ1R6a3RmSWZHRTMtOFNta3VLUUx3UUxfckJWTVYtc2swY2FxNjBUN3VqakVFYWdPMlpLbGFxcXRINGNjN1pBQy1YVHRoeGMzYURHUHhyWUlmeFllOFBIZTQtRDVWSEdxZEItNUM0OHJCSWpkaGh3S010bzRvTEJoOW5WV3hjd2s1S25MRTU1LXM": {
+    "title": "2026 GSOC Goldline Open: Wednesday's watch guide - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFFEVmtxWHBtM0Fnd3VuVVNvcnpRNWRqR3VnRmwybURFMWZqaW8yVjQwZVF2clRWclFzOFA4bFBLQ1JMRFZlYkhCdkczSDVEQWdqZ3lKWFgwYzdkYXdsdVRJU3VRX0NxLWx2dlhqb2Zpal9lM1k3QXlJcDAzQy05emliV1EzcGczZm1JYXdMNGtKQ3ZTLTlnZ2130gGaAUFVX3lxTE1MUURWa3FYcG0zQWd3dW5VU29yelE1ZGpHdWdGbDJtREUxZmppbzJWNDBlUXZyVFZyUXM4UDhsUEtDUkxEVmViSEJ2RzNINURBZ2pneUpYWDBjN2Rhd2x1VElTdVFfQ3EtbHZ2WGpvZmlqX2UzWTdBeUlwMDNDLTl6aWJXUTNwZzNmbUlhd0w0a0pDdlMtOWdnbXc": {
+    "title": "Brookhaven Partners with Microsoft for 'AI Hackathon' - Newswise",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemdYZXJuU2xhYTJjV3ltMHNQRXpMa2tLNlJ0ZTFhVExsUU96LTFnbXZTMWJzYnFQYmt5cktYVDVSbVNOTnk2ekZ3b1I4X3ZUV1Y4aG9FaHg3ZUdMTjMxN01tYzdjSkE3bGE0VVlEaVJoWVZ0bmo0Q09hSDJHS1NIa2c1VndBcUZybjJHdWVjYU9CRXRuQkI1Wmc4cTA": {
+    "title": "Eight Ends: Parity reigns supreme in GSOC season - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakhSMVYxMEE1OGNxUFFoY3JKUUZQbzQ5b1UxM2VFd2FkdUhXRThWSEkzX3gwclFGSFpIMTNFTzFZN3F2TERhSjU3bmNjSWVpRUxvV1pGdk1ZYk41NTQwUnFLVW54NGg4WDRrZ0dfMkotSmpvM2J5UF85QWlDQVlQdTNDLTBpMmtmenVCZ014NFpvRnMxUGNndGFabXQ": {
+    "title": "X Square Hosts Embodied AI Hackathon to Improve Models, Hardware and Foster Developer Ecosystem - Yicai Global",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmtaTDNqMk1wNHlYNXQ1a1dYUDA3NXJQYUlsQUFNSlRLcTBMRlNJVm5HcVdTckk0Y1NXTnFkYnF1Tnk3S3gtbTVIbUVqWm9HVHNLczVoMlR5OVJDSzktbjdKdDhvZE03VXVwQWlVaVZtdXZzSmI5Nmp5V1ZubFNyMHFDbWFuVV9FMHEzWHRuUUp4cTNEU1k5dUI0WDd3dw": {
+    "title": "The Journey Begins: Meet the 2026 GSoC Contributors! - Google Open Source Blog",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXZCcXdfb0RMeGVScG9MTkYzY2RVQ1hYYWdKUmFZY09OLVQ4S1Z3Q3J5N0ZBTlFoRFFVaGlOMWdWQWo5WWNHb0dBMnZDOVFIM2J2bFFyNmlNWm92dWdjb0hHcDhYNmNzNkViTWYtdjFmZkpka2k5YWZybjBjNk9BbloxNFpRWGQxc3NobGo2RGk4X1VVaER6bWpxUXZxUQ": {
+    "title": "How to watch the 2026 GSOC P&H Masters on TV and streaming - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2lMTXpxRy1XMDFGZkF4c3RYU3diRlRHa1lNeHlWU2V0eVpFU2lRQnVEUklfdmY3amZSVFZZMjRDVEdGaFNwRmlvQzRIQkx1RUNjYnA2VTRqYllqdjF5dVJBaWtWSmtoNk9xUGZLdk01QVkzX3NRVTRFTk15SjV1ejJVd19JZlhPOFFKR3ItUzRGSFhMYXg3LW92al9xTkE": {
+    "title": "From Showcasing a Tool to Mentoring It: My GSoC 2026 Journey - Wikimedia.org",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTRzYWdKRTRvVUVwNWZJZHRYaWJSR1ROamZqUkJXLXo5Z3VuMTducUxDUWdPTTNjUEVSajRUR2k0ZzVYeVhwcWw4a09FYm1wX2NVZ3V6aHV2YjRJZEVCSmc4cnNDYWVKdHBOQnFNaUVjSzYtS3Njb3pCaFBGQVlBQjU3T05YRmdreWRUZ08yNkc1bEk2cHhPdDRSdGU4TGlwQl9uMFRR": {
+    "title": "ASU participates in world record-breaking AI hackathon - ASU News",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSC1OelNZQ2NpWnBCOGlvYVYzUmtvcUJXYnZIRVBxSEpPWVhrbTMxd3dFbnNnb0psX01QS0FiY1VuLVFheUl6ck5LZzVPalhORnFtM05NZW9KOHJhMUxFR3JDRzUzYXZGUlkxQ1NQalRvRVZMMDZHWVhkek9fSEVrOGYxLUJiVVpETk12TXVIdU53U3JCWXJsY3ZFcmhnNVU5QkZ5eFZWa1M": {
+    "title": "Open Source, Open Doors, Apply Now for Google Summer of Code! - Google Open Source Blog",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXg0aW9wSklGbTFyTThCbXUwM1QtY0xubTRrc2tIVVRnT2JuZzZEcmNQblFTeS1EQXFGUjE4cHpGcjdzNnFYX1h6SUF5cE5zSGNtMHY5TkQ0OU5jNDJoYlFlaF8tWURweVNFbHEzQ0JZNmJJRWFhXzBzLVlzb1NPV282dkt5UVkxek83bUo3YTdMcG5BeDh4YnlBRkdtRU91RVFUSGFsZHRSaWs": {
+    "title": "How to watch the 2026 GSOC KIOTI Players' Cup on TV and streaming - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1FMWkVWZ0lmd09ULUFiYm5kNGxSTzE1Ti1IOEY3LXlVMjUtX0w4X1puM0RZekNsSktES2IxT2RUbTV2RFZZSVlfMk9fdXhDdWg5U2JIRUhYclRBODRmS1lnZDhOWDVmVk9RY0w3M3VEMC01OFU3cnZTek1wdjhoOVktdGVodGVPYnNJQkYtVkd5SXpCZGdTWnpHN09pSFp2ZkJZcks5bXRBOWw1MDA4": {
+    "title": "Sciences Po AI Hackathon 2026: From Idea to Solution - Sciences Po",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNi1pRWxTbVZ1MW5yWFZEb2hDcHU1aTY1SnI0dnIwMEYtZmdnQXNUVDNUZXpPV05nZHNDZmp2OFlNdnpnenlFOUlxekx0NDdxR2JsM1hCeDY0S0VNN0ExY2ZpY3NhTXgxWkJFLXlWM0FIMDNZYTE5YmFCcnVfSjZtNEFsNUpTMlVMWUo0eDQzMERJUk1TTXZUTWxhOVFIdW9HNGxzZ0F3NlRPMjY5cDE1X25n": {
+    "title": "Google Summer of Code (2005–2026): Two decades of open source impact - Google Open Source Blog",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWDlScS1TVFpZVXYyRnFraFJmc2loR25Lb1IyWVFhNERlNFQ3VHhhNm5aMFN1ekpES2g2UXFHT3JzOXJQSU5wNHVtQ3JCX0hUeThvdUdlQ1oyZ1FEZ0VvTHpSYm9ES1FLSy0wTzFUR0l6ekY0VVNFelhaVXMxell3dngzUTllZ1NJbnF2OG11N1p0QWhhZUsyaWt3X3RsV2FXOTFVeTRmR0k2TjNqa0Qza1Bfdw": {
+    "title": "Physical AI Hackathon Zurich to Use Real Industrial Workcells - A3 Association for Advancing Automation",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiswNBVV95cUxOeUxmeTFlNU9zaDRpZk5hUnpMY2Y1azNPZEoxRmNVbmV3amlkQVRMZ1ZQSGJfRnppME1qbE8ySW5ZVEhVVXl6LWNYZjNBN1lQczRvTGJodFpMUkhiVjc4cXloZUhNLVVpVVBuV2hBOHZSZDV3UGpUblFlWEtKV3NoME14X3c0QzdwNHUtQVZQZWh0RWc3YnYzMzR0YXhsdjV2YlpWRXg5UnFxY2dDTGZuNFZnNER5LU5DRnhvWGoyUVl3Uk1NU09QZUItYVdQVTVZdEJ6SXdpbTdiTG5ZSTBnSFY0cHJRYjQ0bHNKNlUtYzN4anFFS05LT0ZrNUZUV240UFQ5ZkpLR0J6cjFqWXVYQzRyMFFveUk2Q21hSmVWWUg1SEFmQTVOcndvTDZrX1QzdmhSYm5GS3Z4THRwbTdYdm9ITmZ2TlRLSEk4aTZYTWxBeUU1SGlFT1d6c18wOWlnWmFUX25xUnQ2Z3FNQ1hlQ1AzampxZ3RoQ3BwRjFqX2huczBwa3o5OTVUVUV2c1FqajQyQlpzbVZDMnQ0OXpRZEtucVR5elNGMFZOd2p6Ri1QVGM": {
+    "title": "Gallery of Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture - 1 - ArchDaily",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX2hWdUdYM1RucFVrSHlKUDJRWnI2a3MtSFk5M1JxQXpZa2k0YkRYdFVhb3BObkE3dUlIb2k4aFpiV0ctcmZTcEhWWXlSSGpBSGM4WlE2YkpNLUUwajAxMHl1OFVydFRTRXJSeVVUeGx4Ulhod2dsN2lxRU1MY1NvbG1oRkpQQkg2eWh5ZF9yWFZXbDlqUmhwVjR2NDRUanFBdzktSXFKOU9nS2M4WDZibTFFbWxoaEV5": {
+    "title": "External Affairs Minister attends Canada–India AI Hackathon in Toronto - Ministry of External Affairs",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVExyOEl3emQ1SGxFb2tCNWl2cU5veURuRFhIY2hyYnlPdFdSbzhYUGFuZ1pJQkpERUdMWDVzVlM2eVR2UXlkbzFONXF0QVJESlh5ZzBXZFZ2eGdFREtRUW9kTmloSUZ4NlVYOUtBQ1p5Y3phYWZUR3gtcm4yakJRVU9TUnluSjUtRlpSRHE1bDhVZzNaRDBQM0tzMTlvV3Z2a3M1S3dlZ3E3dFhhX21icU45cjBSMkJjSFJzeG5kNA": {
+    "title": "Everbridge Unveils Agentic GSOC, the Future of Security Operations - Business Wire",
+    "platform": "Google News (OS Programs)",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFkzOGF5SlpCaWFSb0NZbFZ6blZNdVBwT19leHc2SVRZa2NwM3Y1aEIwR2dFdHFsWGN5NzdJZ05fdFRzVkxUam9nbFFuRjNlb1gwc01RNFR4ZlZFVkFLb1pjaTllNUo1dEcwOTFwQndCSmF5TG1mUnhrUXBqaTg1X1owaG1GZTRRNHJ4QXZtOFpBQ29ZT1k5czFvSnMyS2kwWkFZT01PdmdEQzZXeEF4Zkx4TElXRlZfc2ZLZTh3aGhFM0k": {
+    "title": "From a rejected applicant to the Mentor Summit: Wikimedia at Google Summer of Code 2026 - Wikimedia.org",
+    "platform": "Google News (OS Programs)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWo4aHp0VGZGWmV2Rk9DWm5wWU8xV21PZEJyQnN5em5YZVk2X09DMEw1RDFZY1pQMjdXUjRMMXVDTXNWWTRSQ0tIY1g5VmJwUVppUVRkWE8tT1ZLcWRoTldtb01TTEFUbFlVNlhkMkVSZnc1c0ZaRlhBT01WQUJnYWxWbU1KMEpyR25KbWlIR0RzWTYxcXJMc21DYkxuZzQ0XzZyVEZRNklqOWdQNzZESVhRSTNlWHNGeE5YcDJwM1pybWhjdkJaWkNR": {
+    "title": "Reconnecting with the heart of open source: Highlights from our 2026 GSoC India tour - Google Open Source Blog",
+    "platform": "Google News (OS Programs)",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT084bUM1QllaUDBXT0JpZU84WjM3Y2ZLSFVaN1pYdFNhVkpfVU9PZWJOMUJVZm9vbHdCeWgzY2ZoOXd3blNCRVlJOUdMMWU4M1VLNjQ0OW9DRkZDTzNYTjhLTExYZTJzMXZ3ZVFIRmtBNU40aHVJay1acmtQVnR4NVh3emo3LU1WT1RMdnA2QmVoMElmUjhSUS1rUVFZTE8zRU9WUHpCUmh1RW1ieU50bVJWX0Y1U1ZnSVpoZVpVb2RlQTFtcVMxdWN3": {
+    "title": "Video | India-Canada Ties | Jaishankar At AI Hackathon: AI Must Be Accessible To All, Not Deepen Inequality - NDTV",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdTRDcHFWYms5UHJFeExFWmg3WGc3ZVhQZUNWMHc0ZWxOQTlXY0FLRVNwTVl4QVhOTXJvaTA5NktuZEhpcFY3RmkyMXV1bm45aFNWMmhtZy1FTUNQbDQ1a1NxV3A5aDg3bE1CRmZDSlRZTzdCU2t4d01jOGxoOUdYTVJxU0U4N1RDRWgwNGlaUjVKQmlvSGo4V3d3TkdBOVJtV3dfN2gwSXExaUdxWjNra2p2cEo4MGtCc3EtMnZMSzIwZHpLVld3RHIteXU": {
+    "title": "Canada-India bond \"goes far beyond govt\": FM Anita Anand hails ties at AI hackathon - ANI News",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://peakhacks-2027.devfolio.co": {
+    "title": "PeakHacks 2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://pico-space-program.devpost.com": {
+    "title": "Build with AI - PICO Space Program",
+    "platform": "Devpost",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling": {
+    "title": "Where the Wild Features Are",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://relate.devpost.com": {
+    "title": "Relate by Neo4j Hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://skyvex.devfolio.co": {
+    "title": "SKYVEX'27",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://speeddemon.dev/2027": {
+    "title": "Speed Demon 2027: A hackathon for slow languages",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://speeddemon.dev/board": {
+    "title": "HN: Speed Demon, a 72-hour hackathon where every push is timed on one box",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://startup-sengal-2026.devfolio.co": {
+    "title": "Startup Sengal 2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://summerofcode.withgoogle.com#status-1f2bdb92f5": {
+    "title": "Google Summer of Code — Status Update",
+    "platform": "Google Summer of Code",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/TokenNation/hackathons/Hackanation2026": {
+    "title": "Hackanation 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/cassinihackathons/hackathons/space-for-peace-resilience": {
+    "title": "CASSINI Hackathons - Space for Peace and Resilience",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/cassinihackathons/hackathons/space-for-water": {
+    "title": "CASSINI Hackathons - Space for Water",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/cmguimaraes/hackathons/hack4guimaraes2035": {
+    "title": "Hack4Guimarães 2035",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/copernicuslac-panama/hackathons/seguridad-alimentaria-2026": {
+    "title": "CopernicusLAC Panamá Hackathon 2026 - Seguridad alimentaria",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/cryptocanal/hackathons/commons3nse": {
+    "title": "Common S3nse",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/eclipse-foundation/hackathons/veles-hack-2026": {
+    "title": "Veles Hack 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/eudisROMANIA/hackathons/2026spring": {
+    "title": "EUDIS Defence Hackathon and Mentoring Spring 2026 - Romania",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/impacthubporto/hackathons/fixathon": {
+    "title": "Fixathon",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/instituto-amigu/hackathons/porto-hack-santos-2026": {
+    "title": "Porto Hack Santos 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/kinetiq/hackathons/ElysiumPrecompilesHackathon": {
+    "title": "Elysium Precompiles Hackathon",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/layerx/hackathons/agents-day-braga-2026": {
+    "title": "Agents Day Braga 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/layerx/hackathons/ai-hacker-house-equinox-edition": {
+    "title": "AI Hacker House Equinox Edition",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/layerx/hackathons/ai-hacker-house-solstice-edition": {
+    "title": "AI Hacker House Solstice Edition",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/napulETH/hackathons/ctrl-shift-2026": {
+    "title": "Ctrl Shift Hackathon 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/outsystems/hackathons/build-for-the-future-2026": {
+    "title": "Build for the Future Hackathon 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/paxlegal/hackathons/LegalTech": {
+    "title": "Hackathon by PaxRocket",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/shift-appens/hackathons/shift-appens-2026": {
+    "title": "Shift APPens 2026",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/spacexai/hackathons/spacexai-digital-transformation-lab": {
+    "title": "SpaceXAI Digital Transformation Lab",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://taikai.network/en/talent-garden/hackathons/maritime-security-challenge": {
+    "title": "Maritime Security Hackathon",
+    "platform": "TAIKAI",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://tech.affirm.com/predictpay-from-hackathon-idea-to-smarter-payments-at-scale-a8dc7c3837db": {
+    "title": "From hackathon prototype to production ML: Building PredictPay at Affirm",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://techacks05.devfolio.co": {
+    "title": "Techacks 5.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://tryhivecontent.com/edited": {
+    "title": "Edited on Meta Hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://twilio.devpost.com": {
+    "title": "Twilio Voice AI Hackathon",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://uec-buildfest.devfolio.co": {
+    "title": "UEC BuildFest Hackathon 2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231": {
+    "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443": {
+    "title": "Build a Bot 4.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533": {
+    "title": "Build with AI Hackahton",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725": {
+    "title": "Code Club Online Assessment (FY)",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/code-club-online-assessment-sy-and-ty-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1901536": {
+    "title": "Code Club Online Assessment (SY and TY)",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457": {
+    "title": "Codeft 7.0",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/cybersecurity-innovation-challenge-20-cyber-security-innovation-challenge-20-pimpri-chinchwad-college-of-engi-1901496": {
+    "title": "CyberSecurity Innovation Challenge 2.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905": {
+    "title": "DataVerse 2.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869": {
+    "title": "DevHack 8.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284": {
+    "title": "DEVWARS",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/dronics-drone-hackathon-national-forensic-science-university-goa-1881319": {
+    "title": "DRONICS - Drone Hackathon",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873": {
+    "title": "Grand Hackathon – Technovation 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191": {
+    "title": "Hack Your Path 8.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670": {
+    "title": "Hackers Inside",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/hacksync-2027-24-hour-hackathon-thadomal-sahani-engineering-college-1899209": {
+    "title": "HackSync 2027 -24 hour hackathon",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/ideathon-skill-learners-1896177": {
+    "title": "Ideathon",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539": {
+    "title": "Prompt to Prototype Hackathon",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420": {
+    "title": "Skillinf Open Challenge 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661": {
+    "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120": {
+    "title": "TECHNOVATION 2027 - Bug Hunt & Code Auditor",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://va3ndf.com/blog/hacker-badges": {
+    "title": "Making 1,750 programmable PCB badges for Canada's biggest hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://woc6.devfolio.co": {
+    "title": "Winter of Code 6.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/amazon-kdd-cup-2024-multi-task-online-shopping-challenge-for-llms": {
+    "title": "final-evaluations: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/amazon-kdd-cup-23-multilingual-recommendation-challenge": {
+    "title": "Phase 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/arc-white-box-estimation-challenge-2026": {
+    "title": "Phase 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2023": {
+    "title": "Round 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2025": {
+    "title": "Round 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/flextrack-challenge-2025": {
+    "title": "Final Round : Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/generative-interior-design-challenge-2024": {
+    "title": "Round 2 - private leaderboard: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/global-chess-challenge-2025": {
+    "title": "Round 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/hackaprompt-2023": {
+    "title": ": Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/meltingpot-challenge-2023": {
+    "title": "Round 1: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/meta-comprehensive-rag-benchmark-kdd-cup-2024": {
+    "title": "Phase 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/meta-crag-mm-challenge-2025": {
+    "title": "Round 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/mosquitoalert-challenge-2023": {
+    "title": ": Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/neurips-2020-procgen-competition": {
+    "title": "Round 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/neurips-2023-citylearn-challenge": {
+    "title": "Phase 2: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/neurips-2023-the-neural-mmo-challenge": {
+    "title": "Round 1: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/orak-game-agent-challenge-2025": {
+    "title": "Phase 1: Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.aicrowd.com/challenges/sounding-video-generation-svg-challenge-2024": {
+    "title": ": Completed",
+    "platform": "AICrowd",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.codabench.org/http:/iocaine:42069/competitions/public/X-Y9jDVnUv2jjAc2s5_b_Q%3Ctr%3E": {
+    "title": "He arrived.",
+    "platform": "Codabench",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.codabench.org/http:/iocaine:42069/competitions/public/X-Y9jDVnUv2jjAc2s5_b_Qvalue%3D%27%27%2F%3E-logo%27%2F%3E%3C%2Fa%3E%3C%2Ftd%3E": {
+    "title": "Was dinned into.",
+    "platform": "Codabench",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/accounts/login?next=%2Fcompetitions%2F": {
+    "title": "Log in",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/accounts/signup?next=%2Fcompetitions%2F": {
+    "title": "Sign up",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/297/whats-up-docs": {
+    "title": "What's Up, Docs? Document Summarization with LLMs",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/314/data-to-discovery-propose": {
+    "title": "CONCEPT COMPETITION",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league": {
+    "title": "AI & Social Science Prediction League",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/57/nepal-earthquake": {
+    "title": "Richter's Predictor: Modeling Earthquake Damage",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/66/flu-shot-learning": {
+    "title": "Flu Shot Learning: Predict H1N1 and Seasonal Flu Vaccines",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation": {
+    "title": "Conser-vision Practice Area: Image Classification",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search": {
+    "title": "Competition",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?category=climate": {
+    "title": "Climate",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?category=development": {
+    "title": "Development",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?category=disasters": {
+    "title": "Disasters",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?category=health": {
+    "title": "Health",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?category=science": {
+    "title": "Science",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?type=climate": {
+    "title": "#Climate",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?type=development": {
+    "title": "#Development",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?type=health": {
+    "title": "#Health",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.drivendata.org/competitions/search?type=science": {
+    "title": "#Science",
+    "platform": "DrivenData",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackerearth.com/challenges": {
+    "title": "Compete",
+    "platform": "HackerEarth",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackster.io/contests/autodesk-university-2027-product": {
+    "title": "Build the Autodesk University 2027 Product",
+    "platform": "Hackster.io",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackster.io/contests/autodesk-university-2027-product/submissions": {
+    "title": "View all submissions",
+    "platform": "Hackster.io",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackster.io/contests/emotion-in-motion": {
+    "title": "Emotion in Motion",
+    "platform": "Hackster.io",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackster.io/contests/infineon-boss-battle": {
+    "title": "Infineon Boss Battle in the AI Arena",
+    "platform": "Hackster.io",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackster.io/contests/junkdrawer26": {
+    "title": "Junk Drawer Competition",
+    "platform": "Hackster.io",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.hackster.io/contests/sustain-the-system": {
+    "title": "Sustain the System",
+    "platform": "Hackster.io",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon": {
+    "title": "Reflections from Vibecheck, the formal methods hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.outreachy.org#status-c06af1d29a": {
+    "title": "Outreachy — Status Update",
+    "platform": "Outreachy",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/aiautomationengineer": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/aidataengineer": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/aiinretailecommerce": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/blockquestblockchainchallenge": {
+    "title": "Live TechGig ₹25,000",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/cybershieldchallenge": {
+    "title": "Live TechGig ₹25,000",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/forwarddeployedengineer": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/llmengineer": {
+    "title": "Live TechGig ₹10,000",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/machinelearning": {
+    "title": "Live TechGig ₹10,000",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/modelmanager": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/naturallanguageprocessing": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/neuralnirvanaaiquiz": {
+    "title": "Live TechGig ₹25,000",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://www.techgig.com/challenge/vectordatabase": {
+    "title": "Live TechGig",
+    "platform": "TechGig",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://xr.esa.int/hackathon": {
+    "title": "Registrations open for ESA XR Hackathon 2027",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://zyrelyx-global-ai-hackathon.devpost.com": {
+    "title": "Zyrelyx Global AI Hackathon",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:25:35Z"
+  }
+}
