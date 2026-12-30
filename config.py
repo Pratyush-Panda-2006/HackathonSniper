@@ -112,38 +112,62 @@ SOURCES: list[dict[str, Any]] = [
     {
         "key": "reddit_hackathons",
         "name": "Reddit r/hackathons",
-        "url": "https://www.reddit.com/r/hackathons/new/.rss",
+        "url": "https://old.reddit.com/r/hackathons/new.rss",
         "tier": "rss",
         "tier_group": 1,
         "category": "hackathon",
         "enabled": True,
+        "fallback_rss": (
+            "https://news.google.com/rss/search?"
+            "q=site:reddit.com/r/hackathons+OR+site:reddit.com/r/opensource+OR+"
+            "site:reddit.com/r/developersIndia+OR+site:reddit.com/r/MachineLearning+hackathon"
+            "&hl=en-IN&gl=IN&ceid=IN:en"
+        ),
     },
     {
         "key": "reddit_opensource",
         "name": "Reddit r/opensource",
-        "url": "https://www.reddit.com/r/opensource/new/.rss",
+        "url": "https://old.reddit.com/r/opensource/new.rss",
         "tier": "rss",
         "tier_group": 1,
         "category": "opensource",
         "enabled": True,
+        "fallback_rss": (
+            "https://news.google.com/rss/search?"
+            "q=site:reddit.com/r/hackathons+OR+site:reddit.com/r/opensource+OR+"
+            "site:reddit.com/r/developersIndia+OR+site:reddit.com/r/MachineLearning+hackathon"
+            "&hl=en-IN&gl=IN&ceid=IN:en"
+        ),
     },
     {
         "key": "reddit_developersindia",
         "name": "Reddit r/developersIndia",
-        "url": "https://www.reddit.com/r/developersIndia/search.rss?q=hackathon+OR+gsoc+OR+fellowship&sort=new&restrict_sr=on",
+        "url": "https://old.reddit.com/r/developersIndia/new.rss",
         "tier": "rss",
         "tier_group": 1,
         "category": "india",
         "enabled": True,
+        "fallback_rss": (
+            "https://news.google.com/rss/search?"
+            "q=site:reddit.com/r/hackathons+OR+site:reddit.com/r/opensource+OR+"
+            "site:reddit.com/r/developersIndia+OR+site:reddit.com/r/MachineLearning+hackathon"
+            "&hl=en-IN&gl=IN&ceid=IN:en"
+        ),
     },
     {
         "key": "reddit_ml",
         "name": "Reddit r/MachineLearning",
-        "url": "https://www.reddit.com/r/MachineLearning/search.rss?q=hackathon+OR+competition+OR+kaggle&sort=new&restrict_sr=on",
+        "url": "https://old.reddit.com/r/MachineLearning/new.rss",
         "tier": "rss",
         "tier_group": 1,
         "category": "ai_comp",
         "enabled": True,
+        "fallback_rss": (
+            "https://news.google.com/rss/search?"
+            "q=site:reddit.com/r/hackathons+OR+site:reddit.com/r/opensource+OR+"
+            "site:reddit.com/r/developersIndia+OR+site:reddit.com/r/MachineLearning+hackathon"
+            "&hl=en-IN&gl=IN&ceid=IN:en"
+        ),
     },
     {
         "key": "devto_hackathon",
@@ -327,12 +351,12 @@ SOURCES: list[dict[str, Any]] = [
     {
         "key": "lablab",
         "name": "Lablab.ai",
-        "url": "https://lablab.ai/event",
+        "url": "https://lablab.build/ai-hackathons",
         "tier": "playwright",
         "tier_group": 2,
         "category": "ai_comp",
         "enabled": True,
-        "link_contains": "/event/",
+        "link_contains": "/ai-hackathons/",
     },
     {
         "key": "hackerearth",

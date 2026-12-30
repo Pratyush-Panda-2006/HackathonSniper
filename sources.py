@@ -133,10 +133,11 @@ class SourceResult:
     tier: str
     tier_group: int
     category: str
-    status: str  # OK | EMPTY | TIMEOUT | ERROR
+    status: str  # OK | EMPTY | TIMEOUT | ERROR | SKIPPED
     count: int = 0
     duration_s: float = 0.0
     error: str = ""
+    note: str = ""
 
 
 def _clean_text(value: str) -> str:
@@ -249,33 +250,42 @@ def _extract_links_from_soup(
 # ---------------------------------------------------------------------------
 # Generic RSS Plugin (Google News, HN, Reddit, Dev.to, Kaggle)
 # ---------------------------------------------------------------------------
-async def fetch_rss_source(source: dict[str, Any], client: httpx.AsyncClient) -> list[RawItem]:
-    """Fetch and parse any RSS/Atom feed using the shared httpx client."""
-    url = str(source["url"])
-    name = str(source["name"])
-    category = str(source.get("category", "hackathon"))
+_REDDIT_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:144.0) "
+        "Gecko/20100101 Firefox/144.0"
+    ),
+    "Accept": "application/rss+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
 
-    headers = {}
-    if "reddit.com" in url:
-        headers["User-Agent"] = f"HackathonSniper/2.0 (by /u/hackathonsniper_bot)"
+_REDDIT_GNEWS_FALLBACK = (
+    "https://news.google.com/rss/search?"
+    "q=site:reddit.com/r/hackathons+OR+site:reddit.com/r/opensource+OR+"
+    "site:reddit.com/r/developersIndia+OR+site:reddit.com/r/MachineLearning+hackathon"
+    "&hl=en-IN&gl=IN&ceid=IN:en"
+)
 
-    resp = await client.get(url, headers=headers)
-    if resp.status_code != 200:
-        fallback = source.get("fallback_url")
-        if fallback:
-            fb_resp = await client.get(str(fallback))
-            fb_resp.raise_for_status()
-            soup = BeautifulSoup(fb_resp.text, "html.parser")
-            return _extract_links_from_soup(
-                soup,
-                str(fallback),
-                name,
-                category,
-                link_contains="/competitions/",
-            )
-        resp.raise_for_status()
+_PRIZE_RE = re.compile(
+    r"(\$\s*[\d,]+(?:\.\d+)?(?:\s*[kKmMbB])?|₹\s*[\d,]+(?:\s*(?:L|Lakh|Cr|K))?|€\s*[\d,]+(?:\.\d+)?(?:\s*[kKmM])?)"
+)
 
-    parsed = feedparser.parse(resp.content)
+_DATE_RE = re.compile(
+    r"\b("
+    r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}(?:,?\s+\d{4})?"
+    r"|\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?(?:,?\s+\d{4})?"
+    r"|\d{4}-\d{2}-\d{2}"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def _parse_feed_entries(
+    content: bytes,
+    name: str,
+    category: str,
+) -> list[RawItem]:
+    parsed = feedparser.parse(content)
     items: list[RawItem] = []
     for entry in parsed.entries[: config.MAX_ITEMS_PER_SOURCE]:
         title = _clean_text(str(entry.get("title", "")))
@@ -303,6 +313,66 @@ async def fetch_rss_source(source: dict[str, Any], client: httpx.AsyncClient) ->
             )
         )
     return items
+
+
+async def fetch_rss_source(source: dict[str, Any], client: httpx.AsyncClient) -> list[RawItem]:
+    """Fetch and parse any RSS/Atom feed using the shared httpx client.
+
+    For Reddit sources, tries old.reddit.com with realistic browser headers first
+    and automatically falls back to Google News RSS on HTTP 403 or 0 items.
+    """
+    url = str(source["url"])
+    name = str(source["name"])
+    category = str(source.get("category", "hackathon"))
+    is_reddit = "reddit.com" in url or str(source.get("key", "")).startswith("reddit_")
+
+    if is_reddit:
+        items: list[RawItem] = []
+        used_source = "old.reddit.com"
+        try:
+            resp = await client.get(url, headers=_REDDIT_HEADERS)
+            if resp.status_code == 200:
+                items = _parse_feed_entries(resp.content, name, category)
+                if items:
+                    source["_last_note"] = "via old.reddit.com"
+                    logger.info("[%s] fetched %d items via old.reddit.com", name, len(items))
+                    return items
+                logger.warning("[%s] old.reddit.com returned 0 items; falling back to Google News RSS.", name)
+            else:
+                logger.warning(
+                    "[%s] old.reddit.com returned HTTP %d; falling back to Google News RSS.",
+                    name,
+                    resp.status_code,
+                )
+        except Exception as exc:
+            logger.warning("[%s] old.reddit.com error (%s); falling back to Google News RSS.", name, exc)
+
+        fallback_url = str(source.get("fallback_rss") or _REDDIT_GNEWS_FALLBACK)
+        fb_resp = await client.get(fallback_url)
+        fb_resp.raise_for_status()
+        items = _parse_feed_entries(fb_resp.content, name, category)
+        used_source = "Google News RSS"
+        source["_last_note"] = f"fallback: {used_source}"
+        logger.info("[%s] fetched %d items via %s fallback.", name, len(items), used_source)
+        return items
+
+    resp = await client.get(url)
+    if resp.status_code != 200:
+        fallback = source.get("fallback_url")
+        if fallback:
+            fb_resp = await client.get(str(fallback))
+            fb_resp.raise_for_status()
+            soup = BeautifulSoup(fb_resp.text, "html.parser")
+            return _extract_links_from_soup(
+                soup,
+                str(fallback),
+                name,
+                category,
+                link_contains="/competitions/",
+            )
+        resp.raise_for_status()
+
+    return _parse_feed_entries(resp.content, name, category)
 
 
 # ---------------------------------------------------------------------------
@@ -680,12 +750,97 @@ async def fetch_unstop_api(source: dict[str, Any], client: httpx.AsyncClient) ->
     return items
 
 
+async def fetch_lablab_playwright(
+    source: dict[str, Any],
+    context: Any,
+    semaphore: asyncio.Semaphore,
+) -> list[RawItem]:
+    """Specialized Playwright extractor for https://lablab.build/ai-hackathons."""
+    url = str(source["url"])
+    platform = str(source["name"])
+    category = str(source.get("category", "ai_comp"))
+
+    async with semaphore:
+        page = await context.new_page()
+        try:
+            await page.goto(url, wait_until="networkidle", timeout=22000)
+            try:
+                await page.wait_for_selector("a[href*='/ai-hackathons/'], article, main a", timeout=6000)
+            except Exception:
+                pass
+            # Scroll once to trigger lazy-loaded hackathon cards
+            await page.evaluate("window.scrollTo(0, document.body.scrollHeight * 0.7)")
+            await page.wait_for_timeout(2000)
+            html = await page.content()
+        finally:
+            await page.close()
+
+    soup = BeautifulSoup(html, "html.parser")
+    items: list[RawItem] = []
+    seen: set[str] = set()
+    base_norm = normalize_url(url)
+
+    for a in soup.select("a[href]"):
+        raw_href = str(a.get("href", "")).strip()
+        if not raw_href or raw_href.startswith(("#", "javascript:", "mailto:")):
+            continue
+        href = urljoin("https://lablab.build", raw_href)
+        parsed = urlparse(href)
+        if "lablab.build" not in parsed.netloc.lower():
+            continue
+        if "/ai-hackathons/" not in parsed.path.lower() and "/event/" not in parsed.path.lower():
+            continue
+
+        norm = normalize_url(href)
+        if not norm or norm == base_norm or norm in seen:
+            continue
+
+        card = a.find_parent(["article", "section", "li"]) or a.parent or a
+        card_text = _clean_text(card.get_text(" "))
+        heading = (
+            a.select_one("h1, h2, h3, h4, .title, .name")
+            or card.select_one("h1, h2, h3, h4, .title, .name")
+        )
+        title = _clean_text(heading.get_text(" ")) if heading else _clean_text(a.get_text(" "))
+        if _looks_like_noise_title(title):
+            continue
+
+        prize_match = _PRIZE_RE.search(card_text)
+        prize = prize_match.group(1) if prize_match else ""
+        date_matches = _DATE_RE.findall(card_text)
+        deadline = " – ".join(dict.fromkeys(date_matches[:2])) if date_matches else ""
+
+        seen.add(norm)
+        items.append(
+            RawItem(
+                title=title[:140],
+                platform=platform,
+                url=href,
+                description=card_text[:380] if card_text else f"AI Hackathon on {platform}",
+                deadline=deadline,
+                prize=prize,
+                mode="Online",
+                item_type="hackathon",
+                category=category,
+            )
+        )
+        if len(items) >= config.MAX_ITEMS_PER_SOURCE:
+            break
+
+    source["_last_note"] = "via lablab.build (Playwright)"
+    logger.info("[%s] Playwright extracted %d raw hackathon cards from %s.", platform, len(items), url)
+    return items
+
+
 async def fetch_playwright_page(
     source: dict[str, Any],
     context: Any,
     semaphore: asyncio.Semaphore,
 ) -> list[RawItem]:
     """Render a JS-heavy site using a shared Playwright BrowserContext."""
+    if source.get("key") == "lablab":
+        return await fetch_lablab_playwright(source, context, semaphore)
+
     url = str(source["url"])
     async with semaphore:
         page = await context.new_page()
@@ -755,6 +910,7 @@ async def _run_timed(
         items = await asyncio.wait_for(coro, timeout=config.PER_SOURCE_TIMEOUT)
         duration = time.monotonic() - start
         status = "OK" if items else "EMPTY"
+        note = str(source.pop("_last_note", ""))
         return items, SourceResult(
             key=key,
             name=name,
@@ -764,6 +920,7 @@ async def _run_timed(
             status=status,
             count=len(items),
             duration_s=duration,
+            note=note,
         )
     except asyncio.TimeoutError:
         duration = time.monotonic() - start
@@ -794,21 +951,24 @@ async def _run_timed(
 
 
 def format_fetch_summary(stats: list[SourceResult]) -> str:
-    """Format a crisp Source | Status | Raw Items Found | Duration table."""
+    """Format a crisp Source | Tier | Status | Raw Items | Duration | Notes table."""
     if not stats:
         return "No sources were executed."
-    cols = [("Source", 28), ("Tier", 4), ("Status", 8), ("Raw Items", 9), ("Duration", 8)]
+    cols = [("Source", 28), ("Tier", 4), ("Status", 8), ("Raw Items", 9), ("Duration", 8), ("Notes", 24)]
     header = " | ".join(label.ljust(w) for label, w in cols)
     sep = "-+-".join("-" * w for _, w in cols)
     lines = [header, sep]
     for s in sorted(stats, key=lambda r: (r.tier_group, r.name.lower())):
         src_name = s.name if len(s.name) <= 28 else s.name[:27] + "…"
+        note_text = s.note or s.error
+        note_col = note_text if len(note_text) <= 24 else note_text[:23] + "…"
         lines.append(
             f"{src_name.ljust(28)} | "
             f"T{s.tier_group}  | "
             f"{s.status.ljust(8)} | "
             f"{str(s.count).rjust(9)} | "
-            f"{s.duration_s:6.1f}s"
+            f"{s.duration_s:6.1f}s | "
+            f"{note_col}"
         )
     ok = sum(1 for s in stats if s.status == "OK")
     total_raw = sum(s.count for s in stats)
