@@ -89,17 +89,41 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-psie-daily-metrics-report-2026-12-30-547i": {
+    "title": "Hydra-PSIE Daily Metrics Report: 2026-12-30",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://dev.to/chen_chen/how-to-verify-windows-installers-with-sha-256-and-keep-your-setup-adware-free-42i7": {
+    "title": "How to Verify Windows Installers with SHA-256 (and Keep Your Setup Adware-Free)",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://dev.to/cussen_qafar_14692865ef95/excited-to-join-the-dev-new-year-challenge-4eo0": {
     "title": "Excited to Join the DEV New Year Challenge!",
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/daimones/the-ghost-in-the-global-machine-why-your-ngos-ai-thinks-like-a-stanford-grad-386": {
+    "title": "The Ghost in the Global Machine: Why Your NGO's AI Thinks Like a Stanford Grad",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://dev.to/developerz-ai/what-happens-when-an-ai-agent-tries-to-write-to-your-database-1cn6": {
     "title": "What happens when an AI agent tries to write to your database",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/euk_ela_a3e7ed01aa3f7314e/opencode-270-removed-webfetch-check-these-three-permissions-before-upgrading-21g8": {
+    "title": "OpenCode 2.7.0 Removed webfetch — Check These Three Permissions Before Upgrading",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
   },
   "https://dev.to/existsrarely/building-delivia-route-matched-food-delivery-for-people-who-are-still-moving-1d4c": {
     "title": "Building Delivia: route-matched food delivery for people who are still moving",
@@ -119,6 +143,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/furkangozukara/how-to-make-long-ai-videos-locally-chain-match-and-join-clips-1lpm": {
+    "title": "How to Make Long AI Videos Locally: Chain, Match and Join Clips",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://dev.to/itsjustmatrix/aangan-turning-handwritten-recipes-family-voice-notes-into-reasons-to-call-home-3228": {
     "title": "Aangan — Turning Handwritten Recipes & Family Voice Notes into Reasons to Call Home (#SarvamYearEndHackathon)",
     "platform": "Dev.to #hackathon",
@@ -137,6 +167,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/mininglamp/deploying-octo-06-verifying-availability-after-the-first-boot-3bpm": {
+    "title": "Deploying Octo #06: Verifying Availability After the First Boot",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://dev.to/mobil3/cuanto-cuesta-patrocinar-un-hackathon-rangos-en-mxn-por-nivel-56ik": {
     "title": "Cuánto cuesta patrocinar un hackathon: rangos en MXN por nivel",
     "platform": "Dev.to #hackathon",
@@ -149,11 +185,23 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/moonlitdream/shipping-six-small-products-in-a-week-accessibility-privacy-ux-and-bilingual-tooling-mi8": {
+    "title": "Shipping six small products in a week: accessibility, privacy UX, and bilingual tooling",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://dev.to/nemoryoliver/open-source-ai-agent-sandboxing-isolation-benchmark-2027-28ln": {
     "title": "Open-Source AI Agent Sandboxing & Isolation Benchmark (2027)",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/qusou/how-to-search-727k-public-telegram-channels-and-groups-without-login-2026-guide-3g5f": {
+    "title": "How to Search 727K+ Public Telegram Channels and Groups Without Login (2026 Guide)",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
   },
   "https://dev.to/rowline_data/my-rules-missed-16-real-application-questions-one-of-them-just-says-please-select-one-of-the-2j9c": {
     "title": "My rules missed 16 real application questions. One of them just says \"Please select one of the following\"",
@@ -653,6 +701,12 @@
     "status": "notified",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://hacktu-8.devfolio.co": {
+    "title": "HackTU 8.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://horizonfest2027.devfolio.co": {
     "title": "HorizonFest 2027",
     "platform": "Devfolio",
@@ -676,6 +730,90 @@
     "platform": "MyGov / Innovate India",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://innovateindia.mygov.in#status-ccaf7447e8": {
+    "title": "MyGov / Innovate India — Status Update",
+    "platform": "MyGov / Innovate India",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon": {
+    "title": "AGENT STACK 48 - AI Agents & Tools Hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/ai-agents-copilots-hackathon": {
+    "title": "AI Agents & Copilots Hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/ai-for-good": {
+    "title": "AI for Good",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/ai-infra-summit-hackathon": {
+    "title": "AI Infra Summit Hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/amd-developer-hackathon-act-iii": {
+    "title": "AMD Developer Hackathon: ACT III",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/amd-lablab-ai-academy-challenge": {
+    "title": "AMD AI League",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/assemblyai-voice-agent-hackathon": {
+    "title": "AssemblyAI - Voice Agent Hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/ibm-bob-2-hackathon": {
+    "title": "IBM Bob 2.0 hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/respawn-hackathon": {
+    "title": "Respawn Hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/techex-global-london-hackathon": {
+    "title": "TechEx Global London Hackathon 2027",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/vultr-hackathon": {
+    "title": "Vultr: Agent Rush Hackathon",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/wearedevelopers-hackathon": {
+    "title": "WeAreDevelopers x BAND present: Dark Factory (hackathon edition)",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://lablab.build/ai-hackathons/year/2025": {
+    "title": "Past Hackathons",
+    "platform": "Lablab.ai",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
   },
   "https://learn-specs.devpost.com": {
     "title": "Learn AR with SPECS",
@@ -743,6 +881,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdEVhVXA5eDVYVUFaWl9BVHg5YnpnX3pFbjZhV045TWN5TnoyY291Y1o3d3Q3SjlZWXRTQjZlbEdDeXlRNDBTMFBxRjNEV2pjV095QWhuZEtybjJyQnplUlNnWnFvOEJGM2dPLWRGODJlSUZXVUx4c19uY1VlSTBfdS1Xd1lieHo5cXFabTI1R3ktZ3E1NUkyWHprNTRzYTM2NnNweE5qaml5NGJYblQ3aVVGeHI0LUVEOEsyRi1kNmZWRXpLZVNRNE0zNjBQTjYxOVZ4YlZqakNKUC1TcW1hbHU1b254N3I1RHfSAe8BQVVfeXFMTzk3ekJ0VGNETTN1WkNGV2NuZXRMM3FqMEVLS2VveEVtQWJmLVVqeDVfYm5sU2hWbDlpTldhVnJHTlZvekVNMHhNWkh4NEprYm5UU1djVmprOWd4ZEhLdUZfOG1DNG5ta2FTV0dlOFl6Q01NMWN4QUpZMXpjYk9BV2wybEtZRnJuYllQcDNKSXZaWHBBY21pM2lPb1ZqdkZzVlhtVzd1dXJNVDdLb212NlJKdWxINFd0cE93eEw5Ul9LNlMwbkRyMDJWb1pscEhFSnFGS1hSdzFxUTVGLUwyeldBNU5LS0lrcW9GeUFKLW8": {
+    "title": "Students build AI tools to spot blood sugar drops and heart attack risks in 36 hours - India Today",
+    "platform": "Google News (AI Hackathons)",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZOFJfcjNjV2JrWHNZYlhiZFZWV1R6dzdxMjlYR2RnTVo3cWVGWnRXRGhLQllINW1LMktsV2o4ZmtGUG9ROURSYzlTemhId3BVZHFRZQ": {
     "title": "Building Teen Mania Bench at the Vals AI Hackathon: How Chatbots Respond to Teen Mania - Vals AI",
     "platform": "Google News (AI Hackathons)",
@@ -778,6 +922,12 @@
     "platform": "Google News (AI Hackathons)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWXd0OXJfOUxhMnFNYm8yUVNtZkNjTUNXazdxZDNyX1hlamlucmxsLXNTeUJEeGcwMkxNWkh0bHcxa0tlRzhHMVR2Q3MyQ2czbHRET1oxOTU3cmt3MDAyektwejBpZ2ZyMHcycXhQMmtwdFYwNmlvajVETk9SeGtQeV9BM254dDQ": {
+    "title": "Canada–India AI Hackathon: Innovation at the intersection of disciplines - University of Waterloo",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
   },
   "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeG95V3dNSFFtMHBPZlIzeVNNOV9BaUMzNUQyYi1TMkNOMGJyb2w4QXpoMjg2VkRIczRUakR6RHQ4WW1LSzB2NGJSUFQtZWtrcHhyN1BWQUlEWDJDZ1ZLdlB3QUZUemxpYzdQamtVN3pCLTNWdnBLdkpITlBWaGcwU2lZVUZMNXpMZGN1M2pCMnhfYnRrY1p2WGFiVkJDUzZEbTVTNzQ0WnJCMU1QMmVSUmpRS1E2UG1ZWUZId1ROMnBZMDFYM3JlTC1PdlVwQlpmaG9KTnhySFZRQXFsRndrOTc3cmk5ZEluSkRoVUZjWV9hamJHbk9adm0zY1l0dlh3TWNSQUxUNUl1c1HSAZACQVVfeXFMT09hOUlzTkJJWGtLUUhJRlFlaVlHNEk0Y05VVHd4UjhqMS1QYUVMZUJ1SEd6UVprZEhFeXBhQ194YWhKYW5Lb2lmcjNOWUJtenVzYWRZc05kTW1pRm8yTU84QTVwZ002dVAwaWZwWV9mb2YwWTFiQ1dzSTJXUzd5QkVpNlJXYVlMTUZuQnhHZS1NcjFFN2xwRzM5UUpGTDdSeEY3SU9DeGpCaENic2NpX01wRGszcmlpejhYRWduaWctbjduNjZjWjJacHgtejdiVlJQcGVxS0NBS0hqb3otWUYwN3BOeE9jenptdXpLejNSN2FDRURaaEQ3cGhrbXFVMFREWEUwdW81dGZmRkkwcGg": {
     "title": "Escape Velocity 2.0: EVOCS Engages 250+ Builders in Agentic AI Hackathon at ABES Engineering College - Business Standard",
@@ -899,6 +1049,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFVReXk3d2wtZ2JxTTNZYmVockVLWEh2eWRCdzJmYWlGZWVhV1lBX3NDMDVSaG1qZHhWcDM3SWtseFBQUDZVLUlORE42em5LQ0otbjhyRVhrWjlzSjlCcW52ckxWa0JvSXQ2WHVHc2lEeFFVS2dpajFfU3BPaWphTm43dlRQUGRXUlFybEVkbW1QYUFORjhpbWJjWkhpc1hYRmZVWmRncVBKaTg": {
+    "title": "ProposalForge Team Wins Top Prize at CFAR Agentic AI Hackathon - A*STAR",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2026-12-30T03:39:33Z"
+  },
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1FMWkVWZ0lmd09ULUFiYm5kNGxSTzE1Ti1IOEY3LXlVMjUtX0w4X1puM0RZekNsSktES2IxT2RUbTV2RFZZSVlfMk9fdXhDdWg5U2JIRUhYclRBODRmS1lnZDhOWDVmVk9RY0w3M3VEMC01OFU3cnZTek1wdjhoOVktdGVodGVPYnNJQkYtVkd5SXpCZGdTWnpHN09pSFp2ZkJZcks5bXRBOWw1MDA4": {
     "title": "Sciences Po AI Hackathon 2026: From Idea to Solution - Sciences Po",
     "platform": "Google News (AI Hackathons)",
@@ -940,6 +1096,12 @@
     "platform": "Google News (OS Programs)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGpEUEhuV3lQYlFpT0VJV3FtTVJ2WWR3VW8tUVh3TlQzRlUyN21aUEoyS0lJaGNPOThYN01NMWpjMFV6MzRXVlRuaE00ZE1vQjRiLTdPWV94VzRWanM4MWFPVUI0TXJTRFNIODJJLWdNdmxnY0pKaWZNYXJwd0VEdFJCN3hUelVGV1IxWlExODRoMGZpTEMtcWozdVpYSWoweW16SnZDeUlMOUU3YWhGd2twektlbndfQTR1NmRBMHctOTRSeDRfdNIB1gFBVV95cUxOMzFheDZKem8zRXNpbXZuQnY5dnJHdmZCU3dNRG91ZHByRXV1dDc3UmtJU3RaZ3o5Q1RuWk10VzRuQWJLQURWeGNlT2k0bTkwZXNWWm9kSktubHM0SXZnYmxJaGZibm1yRUR1V0JOaU5JRWlfcDZtU0VjNWFaNEVzUVg5OUNGTGdPZ2JpUkRYMGQweTUzMl9Xd3JGNm1CenNGSFFtY2hpaUZodUxpeUE2dzR3dkNoMHVVRFhVRU5WUUVwTnFRSnNoM0puNFJ0Z3l0UHM5RjVR": {
+    "title": "EAM Jaishankar emphasizes potential of responsible AI at Canada–India hackathon - The New Indian Express",
+    "platform": "Google News (AI Hackathons)",
+    "status": "notified",
+    "first_seen": "2026-12-30T03:39:33Z"
   },
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQWo4aHp0VGZGWmV2Rk9DWm5wWU8xV21PZEJyQnN5em5YZVk2X09DMEw1RDFZY1pQMjdXUjRMMXVDTXNWWTRSQ0tIY1g5VmJwUVppUVRkWE8tT1ZLcWRoTldtb01TTEFUbFlVNlhkMkVSZnc1c0ZaRlhBT01WQUJnYWxWbU1KMEpyR25KbWlIR0RzWTYxcXJMc21DYkxuZzQ0XzZyVEZRNklqOWdQNzZESVhRSTNlWHNGeE5YcDJwM1pybWhjdkJaWkNR": {
     "title": "Reconnecting with the heart of open source: Highlights from our 2026 GSoC India tour - Google Open Source Blog",
