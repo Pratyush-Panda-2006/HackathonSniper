@@ -77,6 +77,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/alexr/claude-seo-a-free-seo-audit-team-inside-claude-code-18f9": {
+    "title": "Claude SEO: a free SEO audit team inside Claude Code",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://dev.to/alook_ai/seven-opencode-alternatives-in-2026-shared-rooms-native-clis-and-local-agents-44l4": {
     "title": "Seven OpenCode Alternatives in 2026: Shared Rooms, Native CLIs, and Local Agents",
     "platform": "Dev.to #opensource",
@@ -113,6 +119,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
   },
+  "https://dev.to/chestasharma_23/how-i-designed-ai-firewall-a-layered-defense-against-prompt-injection-3nkf": {
+    "title": "How I Designed AI Firewall: A Layered Defense Against Prompt Injection",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://dev.to/clearload/completing-an-acca-manual-j-8th-ed-room-by-room-field-takeoff-worksheet-without-blueprints-for-4p6o": {
     "title": "Completing an ACCA Manual J (8th Ed.) Room-by-Room Field Takeoff Worksheet Without Blueprints for Existing-Home HVAC Replacements",
     "platform": "Dev.to #hackathon",
@@ -124,6 +136,12 @@
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/codebyarnob_23/what-i-learned-contributing-to-an-encrypted-calendar-project-4lkk": {
+    "title": "What I learned contributing to an encrypted calendar project",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://dev.to/cussen_qafar_14692865ef95/excited-to-join-the-dev-new-year-challenge-4eo0": {
     "title": "Excited to Join the DEV New Year Challenge!",
@@ -197,6 +215,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/itsatnorz/switching-antigravity-accounts-without-touching-tokens-fpc": {
+    "title": "Switching Antigravity accounts without touching tokens",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://dev.to/itsjustmatrix/aangan-turning-handwritten-recipes-family-voice-notes-into-reasons-to-call-home-3228": {
     "title": "Aangan — Turning Handwritten Recipes & Family Voice Notes into Reasons to Call Home (#SarvamYearEndHackathon)",
     "platform": "Dev.to #hackathon",
@@ -239,11 +263,23 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/kestrel_data/mcp-pay-per-event-scrapers-vs-raw-long-context-prompts-real-2026-cost-math-300-vs-690-per-ed3": {
+    "title": "MCP + Pay-Per-Event Scrapers vs. Raw Long-Context Prompts: Real 2026 Cost Math ($300 vs. $6.90 per 1K Calls)",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://dev.to/krishnasai_allu/building-karyaflow-ai-day-5-from-multilingual-ai-planning-to-a-live-agentic-productivity-platform-1702": {
     "title": "Building KaryaFlow AI — Day 5: From Multilingual AI Planning to a Live Agentic Productivity Platform",
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/maik_delgado_6a4c3079ecc8/6-point-qr-code-checklist-before-printing-flyers-menus-or-packaging-3e13": {
+    "title": "6-Point QR Code Checklist Before Printing Flyers, Menus, or Packaging",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://dev.to/manojsatna31/part-1-the-ingestion-pipeline-build-the-knowledge-base-before-you-build-the-chatbot-f7c": {
     "title": "Hybrid RAG System: The Ingestion Pipeline (Part 1)",
@@ -299,6 +335,30 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
   },
+  "https://dev.to/movomarket/building-a-zero-key-crypto-microstructure-scanner-hyperliquid-l2-whale-walls-3-venue-funding-arb-69h": {
+    "title": "Building a Zero-Key Crypto Microstructure Scanner: Hyperliquid L2 Whale Walls, 3-Venue Funding Arb & Coinbase Premium in Python",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://dev.to/mubashira_mubi/big-deal-alerts-in-horilla-crm-get-notified-about-high-value-deals-43co": {
+    "title": "Big Deal Alerts in Horilla CRM: Get Notified About High-Value Deals",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i": {
+    "title": "I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://dev.to/nathfavour/the-goal-im-chasing-in-2027-give-ai-agents-memory-they-can-be-trusted-with-36m9": {
+    "title": "The goal I'm chasing in 2027: give AI agents memory they can be trusted with",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://dev.to/nemoryoliver/open-source-ai-agent-sandboxing-isolation-benchmark-2027-28ln": {
     "title": "Open-Source AI Agent Sandboxing & Isolation Benchmark (2027)",
     "platform": "Dev.to #opensource",
@@ -310,6 +370,12 @@
     "platform": "Dev.to #hackathon",
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/nihanasherin/sales-targets-set-goals-and-track-progress-by-rep-with-horilla-crm-2ibn": {
+    "title": "Sales Targets: Set Goals and Track Progress by Rep with Horilla CRM",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://dev.to/okarin1511/how-do-you-write-a-regression-suite-for-a-tool-that-rewrites-codebases-435n": {
     "title": "How Do You Write a Regression Suite for a Tool That Rewrites Codebases?",
@@ -365,6 +431,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/sree_jith/can-you-break-our-nodejs-ssrf-guard-multi-tenant-auth-open-security-review-for-agentguard-mcp-5b05": {
+    "title": "Can You Break Our Node.js SSRF Guard & Multi-Tenant Auth? (Open Security Review for AgentGuard MCP v4.0.0)",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://dev.to/srishti_pandey_18fdfe4cdf/5-days-one-stray-many-clips-replayed-i-learned-to-test-a-voice-by-listening-to-it-258h": {
     "title": "5 days. One stray \"<\". Many clips replayed. I learned to test a voice by listening to it. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
     "platform": "Dev.to #hackathon",
@@ -382,6 +454,12 @@
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/upayan/we-built-unisolve-all-your-competitive-programming-stats-in-one-self-hosted-dashboard-2h5j": {
+    "title": "We built UniSolve: all your competitive programming stats in one self-hosted dashboard",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://dev.to/victor1890/my-ai-english-teacher-forgot-who-she-was-after-one-minute-1g8f": {
     "title": "My AI English Teacher Forgot Who She Was After One Minute",
@@ -839,6 +917,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://hackjnu5.devfolio.co": {
+    "title": "HackJNU5.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://hackthefashion-global-26.devpost.com": {
     "title": "HackTheFashion Global'26",
     "platform": "Devpost",
@@ -1289,6 +1373,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMVA4Q3huNEo1X2tDYzV6WHpIUk9VaVE0cEpZWThSUmd1eVJLRUVES0dwekJaTjdKRUNRTVdrdjBtR0FteEtQdDE5NWhTblpQREpYMjY0VlAyd2hkOTA3LXdReWVMYkRJUEJGYjBaTTE0a2ZHTGc2Y1ZIUEFBMnBsS0VBMkFZOHZMNXI1a2MzUldEY29jdzZKMjRtR1ZEVGUwZk5KU2IyZDFvZw": {
+    "title": "SK hynix's AI hackathon halted due to technical glitch - Korea JoongAng Daily",
+    "platform": "Google News (AI Hackathons)",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWVORm4wOW5hU1hIaEg3UlFqeVp4Mzd0aDdlQXFaNF96QllvNHlxU1dKRWVDVWE0VFNEOGJpcEFiUmZxcGc1MWlMNFlZbHBYUWJOTHRLY1hvcHVMOC1pdVVHcVNyVHdMRnRSMzk4cGZVYTh5ZlhoaGV0OU41dGxYRmI0UVJSVGxjQmo1QmUtTTNIbzVLWHVhSkl0OFJ0TVhSZ1BlOWJobjgydw": {
     "title": "Even after having all the skills, hackathon wins, still of no use!! - Reddit",
     "platform": "Reddit r/hackathons",
@@ -1402,6 +1492,12 @@
     "platform": "Google News (AI Hackathons)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaldPYTFPV0didlVsbnBoQXFtWjJqRkZ4WmhMOFhrVVFuZ3NvMVAxSlhST3ZUUTltQzlUbmtJWEZ6a3BrTElHSUxYa2FJWmFMRktCem9CdjdOVVNBOUo4am1SRUMya1NwaWZRdGlfalVlN2o0cXg5Z09EZ3B2cjU4aXlwUWJYR3dMQ1dSNjZmTDh4d0YyTEROcVZmbUZPc0h3Z2NuOEFoMXVEbVZOTUE3SUN4YlI4WjZhYThxWWNQSTh2VFhWcE55cjI1a3M5UQ": {
+    "title": "Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture - ArchDaily",
+    "platform": "Google News (AI Hackathons)",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://peakhacks-2027.devfolio.co": {
     "title": "PeakHacks 2027",
@@ -1625,6 +1721,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973": {
+    "title": "Bharat Edge Builders 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443": {
     "title": "Build a Bot 4.0",
     "platform": "Unstop",
@@ -1697,6 +1799,18 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/hackathon-ai-for-business-reinvention-yukti-27-thiagarajar-school-of-management-tsm-tamil-nadu-1888883": {
+    "title": "Hackathon-AI for Business Reinvention",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://unstop.com/hackathons/hackathon-beyond-ai-verse-dnyanvilas-college-of-engineering-pune-1906840": {
+    "title": "HACKATHON- BEYOND AI VERSE",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100": {
     "title": "HACKAXIOS 2K27",
     "platform": "Unstop",
@@ -1715,6 +1829,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339": {
+    "title": "HackXelerate ’27 – National Level 24-Hour Hackathon",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://unstop.com/hackathons/ideathon-skill-learners-1896177": {
     "title": "Ideathon",
     "platform": "Unstop",
@@ -1727,11 +1847,41 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://unstop.com/hackathons/incursion-of-coders-8-hour-build-hackathon-vikram-university-ujjain-1905740": {
+    "title": "Incursion of Coders — 8-Hour Build Hackathon",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://unstop.com/hackathons/obscura-27-the-astro-club-1894840": {
+    "title": "OBSCURA_27",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319": {
+    "title": "Parallax - Quantitative Trading Challenge",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://unstop.com/hackathons/project-expo-technovation-2027-career-point-cp-university-kota-1906593": {
+    "title": "Project Expo",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
   "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539": {
     "title": "Prompt to Prototype Hackathon",
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626": {
+    "title": "Robotic Innovation Challenge",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://unstop.com/hackathons/skillinf-open-challenge-2027-skillinf-1902420": {
     "title": "Skillinf Open Challenge 2027",
@@ -1762,6 +1912,18 @@
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://unstop.com/hackathons/turbo-horizon-10-kpr-institute-of-engineering-and-technology-coimbatore-1862324": {
+    "title": "Turbo Horizon 1.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T09:41:49Z"
+  },
+  "https://unstop.com/hackathons/zenith-army-institute-of-technology-ait-pune-1905076": {
+    "title": "Zenith",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-31T09:41:49Z"
   },
   "https://va3ndf.com/blog/hacker-badges": {
     "title": "Making 1,750 programmable PCB badges for Canada's biggest hackathon",
