@@ -83,6 +83,18 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/arslalikharal342/make-bash-fast-with-the-jit-off-a-48-hour-race-in-36-slow-languages-4c85": {
+    "title": "Make Bash fast with the JIT off: a 48-hour race in 36 slow languages",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/atharv820/how-i-designed-ai-firewall-a-layered-defense-against-prompt-injection-3h6n": {
+    "title": "How I Designed AI Firewall: A Layered Defense Against Prompt Injection",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://dev.to/bawsi99/five-days-of-building-bhav-the-final-demo-4an5": {
     "title": "Five days of building Bhav: the final demo",
     "platform": "Dev.to #hackathon",
@@ -101,6 +113,18 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
   },
+  "https://dev.to/clearload/completing-an-acca-manual-j-8th-ed-room-by-room-field-takeoff-worksheet-without-blueprints-for-4p6o": {
+    "title": "Completing an ACCA Manual J (8th Ed.) Room-by-Room Field Takeoff Worksheet Without Blueprints for Existing-Home HVAC Replacements",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/clearload/florida-9th-edition-2026-fbc-energy-conservation-takes-effect-dec-31-2026-complete-hvac-acca-3c49": {
+    "title": "Florida 9th Edition (2026) FBC Energy Conservation Takes Effect Dec 31, 2026: Complete HVAC ACCA Manual J/S and Commercial COMcheck Compliance Guide",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://dev.to/cussen_qafar_14692865ef95/excited-to-join-the-dev-new-year-challenge-4eo0": {
     "title": "Excited to Join the DEV New Year Challenge!",
     "platform": "Dev.to #hackathon",
@@ -112,6 +136,18 @@
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://dev.to/daimx1214/i-built-an-adaptive-learning-app-for-students-learnmate-5dod": {
+    "title": "I Built an Adaptive Learning App for Students: LearnMate",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/dakiquang/letting-an-ai-edit-divi-4-pages-without-breaking-them-254c": {
+    "title": "Letting an AI edit Divi 4 pages without breaking them",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://dev.to/developerz-ai/what-happens-when-an-ai-agent-tries-to-write-to-your-database-1cn6": {
     "title": "What happens when an AI agent tries to write to your database",
@@ -131,6 +167,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/ezyfax/zero-upload-document-prep-1-bit-fax-thresholding-local-pdf-unlocking-in-vanilla-js-3359": {
+    "title": "Zero-Upload Document Prep: 1-Bit Fax Thresholding & Local PDF Unlocking in Vanilla JS",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://dev.to/flangehub/open-source-asme-b165-pressure-temperature-rating-dataset-csv-for-astm-a105-f316l-piping-535i": {
     "title": "Open-Source ASME B16.5 Pressure-Temperature Rating Dataset (CSV) for ASTM A105 & F316L Piping Calculators",
     "platform": "Dev.to #opensource",
@@ -149,11 +191,53 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
   },
+  "https://dev.to/hasnain_ahmed/-39lk": {
+    "title": "..",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://dev.to/itsjustmatrix/aangan-turning-handwritten-recipes-family-voice-notes-into-reasons-to-call-home-3228": {
     "title": "Aangan — Turning Handwritten Recipes & Family Voice Notes into Reasons to Call Home (#SarvamYearEndHackathon)",
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/jani_712/dockwall-v03-it-found-your-open-postgres-fixed-the-bind-now-it-guards-the-port-2d21": {
+    "title": "DockWall v0.3: it found your open Postgres, fixed the bind, now it guards the port",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/jani_712/my-2027-goals-ship-small-contribute-big-learn-in-public-4n55": {
+    "title": "My 2027 Goals: Ship Small, Contribute Big, Learn in Public",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/jani_712/the-daily-build-my-2026-printed-as-a-newspaper-3bfl": {
+    "title": "THE DAILY BUILD: My 2026, Printed as a Newspaper",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/jitesh778/convergence2k27-a-new-opportunity-to-grow-15mn": {
+    "title": "Convergence2K27 –A New Opportunity to Grow",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/kaki/an-index-of-free-higher-education-resources-for-self-learners-40dc": {
+    "title": "An index of free higher-education resources for self-learners",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/kestrel_data/5-open-source-ai-mcp-repos-that-hit-114k-stars-in-28-days-real-self-hosting-cost-math-2fkm": {
+    "title": "5 Open-Source AI & MCP Repos That Hit 114K Stars in 28 Days: Real Self-Hosting Cost Math",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://dev.to/krishnasai_allu/building-karyaflow-ai-day-5-from-multilingual-ai-planning-to-a-live-agentic-productivity-platform-1702": {
     "title": "Building KaryaFlow AI — Day 5: From Multilingual AI Planning to a Live Agentic Productivity Platform",
@@ -161,11 +245,29 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/manojsatna31/part-1-the-ingestion-pipeline-build-the-knowledge-base-before-you-build-the-chatbot-f7c": {
+    "title": "Hybrid RAG System: The Ingestion Pipeline (Part 1)",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/mark_mark/wow-5ffd": {
+    "title": "Wow",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://dev.to/mayank_singh_io/hackerrank-orchestrate-december-2026-engineering-an-ai-agent-for-budget-decisions-4hk9": {
     "title": "HackerRank Orchestrate December 2026: Engineering an AI Agent for Budget Decisions",
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/mert_ural/lexa-vs-claude-code-cursor-and-aider-what-actually-differs-2mk1": {
+    "title": "lexa vs Claude Code, Cursor and aider: what actually differs",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://dev.to/mininglamp/deploying-octo-06-verifying-availability-after-the-first-boot-3bpm": {
     "title": "Deploying Octo #06: Verifying Availability After the First Boot",
@@ -178,6 +280,12 @@
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/mobil3/what-a-hackathon-really-costs-line-by-line-27nf": {
+    "title": "What a hackathon really costs, line by line",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://dev.to/mohammad_rois_hadian/-2m7c": {
     "title": "[Boost]",
@@ -197,11 +305,35 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/nightmoose/what-the-paypal-ai-hackathon-winners-did-differently-and-how-i-rebuilt-my-entry-3872": {
+    "title": "What the PayPal AI Hackathon winners did differently, and how I rebuilt my entry",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/okarin1511/how-do-you-write-a-regression-suite-for-a-tool-that-rewrites-codebases-435n": {
+    "title": "How Do You Write a Regression Suite for a Tool That Rewrites Codebases?",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/priya_sajja_c336921bbda87/one-day-one-team-one-idea-our-ai-hackathon-journey-part-2-3553": {
+    "title": "One Day, One Team, One Idea: Our AI Hackathon Journey (Part-2)",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://dev.to/qusou/how-to-search-727k-public-telegram-channels-and-groups-without-login-2026-guide-3g5f": {
     "title": "How to Search 727K+ Public Telegram Channels and Groups Without Login (2026 Guide)",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://dev.to/relacksecurity/how-to-verify-post-quantum-tls-x25519mlkem768-generate-cyclonedx-16-cboms-mlb": {
+    "title": "How to Verify Post-Quantum TLS (X25519MLKEM768) & Generate CycloneDX 1.6 CBOMs",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://dev.to/rowline_data/my-rules-missed-16-real-application-questions-one-of-them-just-says-please-select-one-of-the-2j9c": {
     "title": "My rules missed 16 real application questions. One of them just says \"Please select one of the following\"",
@@ -220,6 +352,18 @@
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/shaik_jouzia_afreen_h/mlh-x-dev-writing-challenege-3m3f": {
+    "title": "MLH X DEV Writing Challenege",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/shivaysinghrajput/running-tinyasr-a-34-mb-int4-pack-a-rust-runtime-and-speech-that-stays-on-the-device-4de1": {
+    "title": "Running TinyASR: A 34 MB INT4 Pack, a Rust Runtime, and Speech That Stays on the Device",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://dev.to/srishti_pandey_18fdfe4cdf/5-days-one-stray-many-clips-replayed-i-learned-to-test-a-voice-by-listening-to-it-258h": {
     "title": "5 days. One stray \"<\". Many clips replayed. I learned to test a voice by listening to it. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
@@ -725,6 +869,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://innovateindia.mygov.in#status-155891db60": {
+    "title": "MyGov / Innovate India — Status Update",
+    "platform": "MyGov / Innovate India",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://innovateindia.mygov.in#status-bca314df9e": {
     "title": "MyGov / Innovate India — Status Update",
     "platform": "MyGov / Innovate India",
@@ -953,6 +1103,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZWQ5TWhFSHZuRmlaZExhQ0VjMXlMLVdUa090bFd6ZU42dW9LRmRGVm9MWW9Kekl4dDZRZmx0dGQ0REwydGwweFNjZlA3SXZwVXRITl9LMlNDU2RJVUpmZDNweG9mWFZBX0oxbHdQOXAxbnFlWnpPbk1xdzRhd0VoLWs2ekhTRjYtRHVIZE1n": {
+    "title": "When to get into Hackathon? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVphZWZVdjhsWVF3dks0V05kY2huSWZFckJ5X1VYWXE3V09Wc1BPU3BTV2pJOUlfWDNXTkM3TUJ0aXZ1S3BSN1lyeHlpbk1MOGkteUhtS3VCVDlUR09mSVlEZHpqcVVMc1R4cXl3RlpzMmhQWHB4M2NTQmh0azdXcFQweU5icS1uRmFxZ21adw": {
     "title": "2026 GSOC Goldline Open: Friday's watch guide - The Grand Slam of Curling",
     "platform": "Google News (OS Programs)",
@@ -995,11 +1151,41 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMzdjeUU0bE1CODllUGtTcGNKdmUySFplLVdsaTJCMnFsUDJKTDMtMzMtbElVOEZMWUhfQjZyZmctakplMkdscElBTW5EeHZFNUk0WklMMFRGLUZEMHFNLTlLbUdKYWxFWEFta3l6bFFtNDRwQ0hHUXk1a3M5aUoydEJzOEJtWVhGeklxLUlLLU13SDV5": {
+    "title": "Arts faculty and students join the Canada–India AI Hackathon - University of Waterloo",
+    "platform": "Google News (AI Hackathons)",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS25MYUVqbmFTZ1lEX1Z5WXZ2OEx5ZjI5VlAwZ1dwWGlvWGFLTzd4SGVvLVJKVHBBeWpuUjExLTliRUdHNmRsQ1REelNwNDdsaEszaHk5SXh6ZmVnU3djN3BjNHVvU192UldicjJxTGp6OXF1VkdJTFFfWkZnLVoxdURsU1QzNmk0SGdwOXhqLXdVVDA1cW1zeg": {
+    "title": "Should I participate in hackathons?? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3pYZk9sdE5iWVMwblA2TUlCQ3RnNGxfNWpiYmxDQk9wS3pieXpqLV9uMXM1djRCQjRPVDNqelVlTWlnRFd5QktGU2xxTkJ2aEdZMVFVdmxhaG5MQUdmZk8wMktNUW9YSTFydTlNXy10MkxtRUZJd3hWZkZIRlJsVEJwRnpza0R0Ui10emd3dWRoYmR4NnlBXw": {
+    "title": "Incomplete question in a hackathon - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFFEVmtxWHBtM0Fnd3VuVVNvcnpRNWRqR3VnRmwybURFMWZqaW8yVjQwZVF2clRWclFzOFA4bFBLQ1JMRFZlYkhCdkczSDVEQWdqZ3lKWFgwYzdkYXdsdVRJU3VRX0NxLWx2dlhqb2Zpal9lM1k3QXlJcDAzQy05emliV1EzcGczZm1JYXdMNGtKQ3ZTLTlnZ2130gGaAUFVX3lxTE1MUURWa3FYcG0zQWd3dW5VU29yelE1ZGpHdWdGbDJtREUxZmppbzJWNDBlUXZyVFZyUXM4UDhsUEtDUkxEVmViSEJ2RzNINURBZ2pneUpYWDBjN2Rhd2x1VElTdVFfQ3EtbHZ2WGpvZmlqX2UzWTdBeUlwMDNDLTl6aWJXUTNwZzNmbUlhd0w0a0pDdlMtOWdnbXc": {
     "title": "Brookhaven Partners with Microsoft for 'AI Hackathon' - Newswise",
     "platform": "Google News (AI Hackathons)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVBuR3BXa0ZPVUdYMkVVd1V5dDE2OEhzOVlxWXlNRW5ZODhYZTV0UUJOMFFDMEtaV1JKVVFnOHR1a1JUdWdReVBRRnd3NUxhdWtaZDA0SUF2OVp2YmdobHltOS1iZF9ORXVxQ1owTGQ3WXc4VGwyOFNpRnNoVG40blF0VmFlR1Buemp1UXhCT3R2a0h6ck5FZ1N3": {
+    "title": "32 teams ready to roll for GSOC Goldline Open in Thunder Bay - The Grand Slam of Curling",
+    "platform": "Google News (OS Programs)",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRWYwVk9aVkVHalE3MUtGVmtNbVZMdjg5TnRfS2drd0FKTXJpR1hQUjUxUWdRV2xpdFZfUjNGd2RtMER0ZF9EVVJsS3R2c3BTNzNBOXgyb3daS3BYUVZnYzVfQXFQTGgwZmRXS1draVFJbXpxdHFSWHY0bzZ6TE1RMWpsc1UzVlJJeXJxd0FseG5aWHo1M3FaamcySQ": {
+    "title": "Hackathon ideas with machine learning - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemdYZXJuU2xhYTJjV3ltMHNQRXpMa2tLNlJ0ZTFhVExsUU96LTFnbXZTMWJzYnFQYmt5cktYVDVSbVNOTnk2ekZ3b1I4X3ZUV1Y4aG9FaHg3ZUdMTjMxN01tYzdjSkE3bGE0VVlEaVJoWVZ0bmo0Q09hSDJHS1NIa2c1VndBcUZybjJHdWVjYU9CRXRuQkI1Wmc4cTA": {
     "title": "Eight Ends: Parity reigns supreme in GSOC season - The Grand Slam of Curling",
@@ -1025,11 +1211,47 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2Y2d0NQYmUxci1iUFJJQVJaLVhjcEtzWlJrc3pGS0lpa2FGMGVVSm10Z0dReTFmUmRickxFMm1FSmV3aG83UjQ0ODJyVEFaZWxyMXpJM0U0dkcwZUt3RG43dWJVR0l5dVJqQnNZNHBQa1FIQWhLd2tDNzNvRllWQWVPRUxVMnVVMUdFNnQ5NERtcUIxNTVhWEE3dXhXUQ": {
+    "title": "AlgoTrade Hackathon 206 (Zagreb, Croatia) - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2lMTXpxRy1XMDFGZkF4c3RYU3diRlRHa1lNeHlWU2V0eVpFU2lRQnVEUklfdmY3amZSVFZZMjRDVEdGaFNwRmlvQzRIQkx1RUNjYnA2VTRqYllqdjF5dVJBaWtWSmtoNk9xUGZLdk01QVkzX3NRVTRFTk15SjV1ejJVd19JZlhPOFFKR3ItUzRGSFhMYXg3LW92al9xTkE": {
     "title": "From Showcasing a Tool to Mentoring It: My GSoC 2026 Journey - Wikimedia.org",
     "platform": "Google News (OS Programs)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTVg2TDJhYnZFQnhJYjlMNWlsazZCa1RNTUlwQ1pXcmlxM2loMG5QMjk1UzJmOGhqVjhkYmNhN2J0VVVwRnFMOHhoWnQwci1ONlVHTnphRmNqa3VlZGUxUWNKYUtXcnozRWZEaDlaaThuY2RSYUp0R0NmaEgtYzl3QU9oUjhCenZaYXRfRWozcjhOZXdlVklUdVZLc3hGUmc": {
+    "title": "Your Success Story: Projects that Led to Recognition, Hackathon Wins, and Job Opportunities! - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbndrdlhMZ1puWVJ3V0VteDdlZi02U29qcnMxUFRsM2dpcEFiMDJmQnVxU2F3a3ZJSkNxTHpfNEpoMHhGSEhFZU1LclIwVE1jZWFiUU9NQ2pDNkxYS2JaM0RCb0lLSDdfTlNzQlBsYzA1cU93SHlKYUNhU3JRNWtIYnZGN0lVV1lnaVQ4b29vNmpBMVNyemZSUkpYcllmV0tZ": {
+    "title": "How to get into hackathons as a beginner. - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNG9FNkZ1VWxua2NGWE0tNWtqanJkRXN5R0ZsaFdKMGFEREN4aC04dDBqLUZlUWV2U0lEZUozWW5EbDJHSWFtOXozVWpkaDI3dm5vTDlFLWgzRExIeElMdXZfbkZMemF6X1k2Q0hwTHpibG1jUDZTbEJqZkg3OTItNU1NSy1ySkhGdE5xLVBqN1JvWkN3X2ZkcmdkY3k0V3ppdlhzNg": {
+    "title": "TIL about hackathons for jobs. Thoughts? Is it worth participating in? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnQxTlpWZWhjalg3MWlyenRpQlk4OE1BZ0RmSUcxTDgzc0NHak03bUtXS2xRQWN0eENUZlpDTEtZOHp3UWdqNkh3dkxGU3BKYmVUVXZScWpfbFBmQ2lXMTFYQ3doZWtjRWVIZ0RPVHdTNkd1RGx3WXBIUU5rdVE2TkFKQVJScUlyaWtET0NQZk1POFZYM2tVeE5KeEJfUF93TVpDTGNn": {
+    "title": "Need information for JP Morgan Code for Good Coding Round - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGZTMWtRcHZvNG9TWE9ldHpqVzhQMkdBejc1V3I4X1NMaHNoNnRna2pJWUh6WFYwQmZ3cTYxZHRMbWZiU0pGak5PNS1ZcmdQUU81ajg5X1pKRlU1TGl0OHYxbDJObUxOR2w5NWptdnd3RlBfTUJGYU05VWY5cWduUnZtSi11di1JTXlwcGtWVzhnc3NNb2pHYjdtTG13Y3BLaEN0cEdR": {
+    "title": "[D] Am I a complete idiot for signing up for a Hackathon? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVTRzYWdKRTRvVUVwNWZJZHRYaWJSR1ROamZqUkJXLXo5Z3VuMTducUxDUWdPTTNjUEVSajRUR2k0ZzVYeVhwcWw4a09FYm1wX2NVZ3V6aHV2YjRJZEVCSmc4cnNDYWVKdHBOQnFNaUVjSzYtS3Njb3pCaFBGQVlBQjU3T05YRmdreWRUZ08yNkc1bEk2cHhPdDRSdGU4TGlwQl9uMFRR": {
     "title": "ASU participates in world record-breaking AI hackathon - ASU News",
@@ -1037,11 +1259,47 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQk1kMnlOQlB2aWlqSXJIaEZ0VE14VWJZNWpRVmMxV1V6NUI4eG1LdTAzZnVuZmlKT2xDRU42V3o2cmRCRWwweGtuSGk1Z3pEcFIwV3JGMTZDTWRqSmxtT1ZkY0oxaTRDc0piaWRpMjQ2MFR6dzlXdEtnbUlLblJlRmNlc2lnOHhxazNaeUhMa3FNY1hNckN6dVk2T19QLVU5SEFxMFJNTQ": {
+    "title": "You need everything other than ML to win a ML hackathon [D] - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUJpbXdLNHdUVlcxZi1GMUlwNFBuZUtfYlRqX0l3elAxb2RzUzhXVUtHS2p2MnFXRWRvSG5aQjV3V0JJcVIwSk5pYkJiTHc2SDRJX08xcnpmMF94UTRLUmpGQ184bE5jOXpQdkJ0WUplYXJvNThNZjRvMkRreUl5UFRSazJqYUw1WUUtVG14X3AwNDl3NE82WlNkUjE0RmduMXhGbk5LQQ": {
+    "title": "Quickest way to get Auth running in Hackathon. What framework would you start with ? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGtWemNBcFNBSHQyTUo2RzBXeElsZ1c0cmx0WVB2Sk9nRlY4VnRYSE9pZUs0QXo2eVF2M0ZRZFZEVklHaXlJSkQtQjRtaEhZNDBhXzU1VVdPSDdyQnRiNldLUmZTcWpSekRsT1E1MTdLaU42cEphVkRSUm91MmpVTzFJeHhVUTc2NFA5Z1hJX3lsUXV2ek1VdGZxVlAyX0NTenU3QnJHQQ": {
+    "title": "What were some really good Hackathons you all have been to? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWExaUFhZ1BpOEQ5akRuVmhYZ3FOQ2VfVXd5SmtYd3dOX0dPcDJRRzVHdmlJQ2ZqQUlUTHgwOUdDakdUeXB4czNHQjJXTTlZLTVMR0p1VlM5dW5BU2NGVVNwSUJ6ZzhfV3VpS05uX3gyUUQ2SmFBZnlDalRFZGt4T01EdUNMdk1nRkdpQVZaSjRQYnhfMTJUWEx1VUlmM2RiY1NacFRlTTM": {
+    "title": "Should I put hackathons, which I didn't win, in my resume? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSC1OelNZQ2NpWnBCOGlvYVYzUmtvcUJXYnZIRVBxSEpPWVhrbTMxd3dFbnNnb0psX01QS0FiY1VuLVFheUl6ck5LZzVPalhORnFtM05NZW9KOHJhMUxFR3JDRzUzYXZGUlkxQ1NQalRvRVZMMDZHWVhkek9fSEVrOGYxLUJiVVpETk12TXVIdU53U3JCWXJsY3ZFcmhnNVU5QkZ5eFZWa1M": {
     "title": "Open Source, Open Doors, Apply Now for Google Summer of Code! - Google Open Source Blog",
     "platform": "Google News (OS Programs)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWVORm4wOW5hU1hIaEg3UlFqeVp4Mzd0aDdlQXFaNF96QllvNHlxU1dKRWVDVWE0VFNEOGJpcEFiUmZxcGc1MWlMNFlZbHBYUWJOTHRLY1hvcHVMOC1pdVVHcVNyVHdMRnRSMzk4cGZVYTh5ZlhoaGV0OU41dGxYRmI0UVJSVGxjQmo1QmUtTTNIbzVLWHVhSkl0OFJ0TVhSZ1BlOWJobjgydw": {
+    "title": "Even after having all the skills, hackathon wins, still of no use!! - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMzhBSW9OM1JHc19HTF9wRG9PZmI3SGdUem01aGtQNjlDNXR2VV9HU0UyODR4ZTRkV2NFV0hTV0ZOY01CRmdOdkJvZktDZS1QQzF5bXVqSGJUdF9OX1ZvVGthM3dLck4zS2c1VjY3TV9fakRPV1VtQkdyTHRmZUE3dWs4cnhRU21mLVRTeGpyd1RlX1JwYkNEWFpMWnNTZkNSTllick9hYUpKUjg": {
+    "title": "I am going to take part in Smart India Hackathon 2024. - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONXg0aW9wSklGbTFyTThCbXUwM1QtY0xubTRrc2tIVVRnT2JuZzZEcmNQblFTeS1EQXFGUjE4cHpGcjdzNnFYX1h6SUF5cE5zSGNtMHY5TkQ0OU5jNDJoYlFlaF8tWURweVNFbHEzQ0JZNmJJRWFhXzBzLVlzb1NPV282dkt5UVkxek83bUo3YTdMcG5BeDh4YnlBRkdtRU91RVFUSGFsZHRSaWs": {
     "title": "How to watch the 2026 GSOC KIOTI Players' Cup on TV and streaming - The Grand Slam of Curling",
@@ -1049,11 +1307,35 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX1UwQWR5YzZSNzlsaS1ZOGpTT2pObkNHajZkTHZjMDdSUmE2c0VibEtETERwWGhoeFdLTjlhU19icU1aTlRRTXFfYW85d1YwNTBpc2pEMkpJYXdXSnFhbUQzTUIxU25IcHJ2a25FV184YzJaQkZKUk5aNmtZX3ZRckdCeVRiejdMb1FEYndISFM3ZExSQ1YxVnVQQ2Nub2VZQzBZRlhHNGM3aGc": {
+    "title": "[D] Some baseline ideas for Amazon ML Challenge '23 - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFVReXk3d2wtZ2JxTTNZYmVockVLWEh2eWRCdzJmYWlGZWVhV1lBX3NDMDVSaG1qZHhWcDM3SWtseFBQUDZVLUlORE42em5LQ0otbjhyRVhrWjlzSjlCcW52ckxWa0JvSXQ2WHVHc2lEeFFVS2dpajFfU3BPaWphTm43dlRQUGRXUlFybEVkbW1QYUFORjhpbWJjWkhpc1hYRmZVWmRncVBKaTg": {
     "title": "ProposalForge Team Wins Top Prize at CFAR Agentic AI Hackathon - A*STAR",
     "platform": "Google News (AI Hackathons)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVR2cnAtemR1d1pCREJ6NDdHeHNvbllJM0ptR1hvQk1oU1h5LVFwZmI5RTVjbnNVVWJOb1gzM0dEQ0JHY1NtNGNpS2ZGQTRENkowVndHQ1NaNlRFOGt3YUlPaFZ5cWdOVklDY05waXMxdWYwVmhYWW5ITUxfV3hwRzhIUWlEYUgzUy1NdjJrRnB3VUtLN3JtWHczZGhtZW0zNHA0T1J3MmI2MkU": {
+    "title": "First Hackathon experience in college , a disaster , tips on how to prepare better - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbUNRMGJGV0FrYUN3VjdjOEdFanhhajc5VU9rRWRnSi1ZUFpTbE13V1RjTFlnX2thZ2xpX25lSF9VYjIzd3JabnZ4X3NGQ2hfdjVmdHVOd1BORkVBTkFvWVdDRzVmQlNkM3dJR280MVc3R2xYNnpFU3AzUWZibzEwVDg0ZDNhV2NocmswTUN6bXEtR215OUxRTFRJaEYwMjFwWlJBYzBVR3c0NW8": {
+    "title": "Should I Join Hackathons Without Much Experience or Wait to Skill Up? - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWtZeVdCX2hPSzRESng3cm9ETXFjaXpzMlFoZ0w3SU5fV2FjUWhyVjUxYlRNMUMxR3FBRldETlBzVmZ5WjhKbUFyNUdJdDZ4Q1Y5aU5RbHRrN1VkV0J6MlkzUWVJdTRxekYtSVlhZW9hdTF3M3RwTi1zWDBDdEEycllXNjVXUVFJRU9UaF9FNFhfMkxKU1pqbzhrRE9lNW10OEFEYkpyTGoyc0U1": {
+    "title": "We won third place in the Azadi Ka Amrit Mahotsav Hackathon for Student Dropout Analysis! - Reddit",
+    "platform": "Reddit r/hackathons",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1FMWkVWZ0lmd09ULUFiYm5kNGxSTzE1Ti1IOEY3LXlVMjUtX0w4X1puM0RZekNsSktES2IxT2RUbTV2RFZZSVlfMk9fdXhDdWg5U2JIRUhYclRBODRmS1lnZDhOWDVmVk9RY0w3M3VEMC01OFU3cnZTek1wdjhoOVktdGVodGVPYnNJQkYtVkd5SXpCZGdTWnpHN09pSFp2ZkJZcks5bXRBOWw1MDA4": {
     "title": "Sciences Po AI Hackathon 2026: From Idea to Solution - Sciences Po",
@@ -1325,6 +1607,18 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/androforge-27-andropedia-community-srmistrmp-1882664": {
+    "title": "AndroForge '27",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://unstop.com/hackathons/anvay-ignite-the-impossible-pimpri-chinchwad-college-of-engineering-research-pccoe-r-pimpri-chinchwad-pune-1892393": {
+    "title": "ANVAY : IGNITE THE IMPOSSIBLE",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231": {
     "title": "ARONEX 1.0 – 24 Hours National Level Hackathon",
     "platform": "Unstop",
@@ -1403,6 +1697,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100": {
+    "title": "HACKAXIOS 2K27",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://unstop.com/hackathons/hackers-inside-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1902670": {
     "title": "Hackers Inside",
     "platform": "Unstop",
@@ -1421,6 +1721,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726": {
+    "title": "Ignition: online project competition, January 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539": {
     "title": "Prompt to Prototype Hackathon",
     "platform": "Unstop",
@@ -1433,6 +1739,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258": {
+    "title": "Speed Demon II: Golden Gate Grand Prix",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2026-12-31T04:37:29Z"
+  },
   "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661": {
     "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
     "platform": "Unstop",
@@ -1444,6 +1756,12 @@
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760": {
+    "title": "The Flutter Protocol",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2026-12-31T04:37:29Z"
   },
   "https://va3ndf.com/blog/hacker-badges": {
     "title": "Making 1,750 programmable PCB badges for Canada's biggest hackathon",
