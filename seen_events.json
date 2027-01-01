@@ -23,6 +23,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://astrathon.devfolio.co": {
+    "title": "Astrathon",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://boathackathon.com": {
     "title": "Boat Hackathon",
     "platform": "Hacker News RSS",
@@ -53,6 +59,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://coderave-2.devfolio.co": {
+    "title": "CODERAVE 2.0",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://cognizant-agenticweb.devpost.com": {
     "title": "Open Agentic Web Challenge",
     "platform": "Devpost",
@@ -77,17 +89,35 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://day-zero27.devfolio.co": {
+    "title": "DAY ZERO 2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/alexr/claude-seo-a-free-seo-audit-team-inside-claude-code-18f9": {
     "title": "Claude SEO: a free SEO audit team inside Claude Code",
     "platform": "Dev.to #opensource",
     "status": "notified",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://dev.to/ali_raza_90/ok-ea2": {
+    "title": "Ok",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/alook_ai/seven-opencode-alternatives-in-2026-shared-rooms-native-clis-and-local-agents-44l4": {
     "title": "Seven OpenCode Alternatives in 2026: Shared Rooms, Native CLIs, and Local Agents",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/amine280/inside-c2pa-jumbf-audio-headers-why-ffmpeg-mapmetadata-1-still-fails-2026-distributor-ai-4mcf": {
+    "title": "Inside C2PA & JUMBF Audio Headers: Why ffmpeg -map_metadata -1 Still Fails 2026 Distributor AI Checks",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://dev.to/arslalikharal342/make-bash-fast-with-the-jit-off-a-48-hour-race-in-36-slow-languages-4c85": {
     "title": "Make Bash fast with the JIT off: a 48-hour race in 36 slow languages",
@@ -101,17 +131,47 @@
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/b1lli/why-running-4-parallel-coding-agents-freezes-your-laptop-and-hits-429s-and-3-stdlib-fixes-47h6": {
+    "title": "Why running 4 parallel coding agents freezes your laptop and hits 429s (and 3 stdlib fixes)",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/backendlabs/why-delete-from-users-breaks-indias-dpdp-rules-may-2027-and-an-offline-cli-to-catch-it-19dm": {
+    "title": "Why DELETE FROM users Breaks India's DPDP Rules (May 2027) — And an Offline CLI to Catch It",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/bawsi99/five-days-of-building-bhav-the-final-demo-4an5": {
     "title": "Five days of building Bhav: the final demo",
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/bogdan_sambo_be2dc54ea397/coeziunea-om-ia-cu-dovezile-la-vedere-30-contributii-2027-01-01-5328": {
+    "title": "Coeziunea OM–IA, cu dovezile la vedere (30 contribuții, 2027-01-01)",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-psie-daily-metrics-report-2026-12-30-547i": {
     "title": "Hydra-PSIE Daily Metrics Report: 2026-12-30",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://dev.to/bunnysayzzz/email-settings-should-be-dynamic-the-guest-demo-should-still-send-nothing-4if3": {
+    "title": "Email settings should be dynamic. The guest demo should still send nothing.",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/caethel/how-i-built-fearless-oracle-solo-with-jetbrains-tools-4kc1": {
+    "title": "How I Built Fearless Oracle Solo with JetBrains Tools",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://dev.to/chen_chen/how-to-verify-windows-installers-with-sha-256-and-keep-your-setup-adware-free-42i7": {
     "title": "How to Verify Windows Installers with SHA-256 (and Keep Your Setup Adware-Free)",
@@ -173,6 +233,18 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/devvisshuuu/hacktoberfest-2026-i-built-a-study-buddy-for-a-friend-two-other-ai-projects-hcn": {
+    "title": "Hacktoberfest 2026: I Built a Study Buddy for a Friend & Two Other AI Projects!",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/ductinhkzz/stop-downloading-200gb-prod-dumps-local-first-db-subsetting-pii-anonymization-in-typescript-knj": {
+    "title": "Stop Downloading 200GB Prod Dumps: Local-First DB Subsetting & PII Anonymization in TypeScript",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/euk_ela_a3e7ed01aa3f7314e/opencode-270-removed-webfetch-check-these-three-permissions-before-upgrading-21g8": {
     "title": "OpenCode 2.7.0 Removed webfetch — Check These Three Permissions Before Upgrading",
     "platform": "Dev.to #opensource",
@@ -208,6 +280,12 @@
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://dev.to/ginigen_ai_010d9180cbbdb1/minicpm-o-55-gguf-on-your-own-device-a-full-duplex-omni-model-builds-from-14-to-34-gib-and-a-20-15dg": {
+    "title": "MiniCPM-o 5.5 GGUF on Your Own Device: A Full-Duplex Omni Model, Builds from 14 to 34 GiB and a 20 KiB-per-Token Cache",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://dev.to/hasnain_ahmed/-39lk": {
     "title": "..",
@@ -275,6 +353,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/latisha05wildcat/stop-debugging-your-chatbot-by-hand-audit-it-with-one-command-25gi": {
+    "title": "Stop debugging your chatbot by hand. Audit it with one command.",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/maik_delgado_6a4c3079ecc8/6-point-qr-code-checklist-before-printing-flyers-menus-or-packaging-3e13": {
     "title": "6-Point QR Code Checklist Before Printing Flyers, Menus, or Packaging",
     "platform": "Dev.to #opensource",
@@ -305,11 +389,23 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/mezilaptop/build-a-sports-data-api-backend-with-python-and-fastapi-5ap2": {
+    "title": "Build a Sports Data API Backend with Python and FastAPI",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/mininglamp/deploying-octo-06-verifying-availability-after-the-first-boot-3bpm": {
     "title": "Deploying Octo #06: Verifying Availability After the First Boot",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
+  },
+  "https://dev.to/mobil3/cuanto-cuesta-organizar-un-hackathon-presupuesto-linea-por-linea-5bbp": {
+    "title": "Cuánto cuesta organizar un hackathon: presupuesto línea por línea",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://dev.to/mobil3/cuanto-cuesta-patrocinar-un-hackathon-rangos-en-mxn-por-nivel-56ik": {
     "title": "Cuánto cuesta patrocinar un hackathon: rangos en MXN por nivel",
@@ -347,6 +443,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://dev.to/mycute_97b39c4e34027570f9/superagent-is-live-on-opencode-codex-claude-code-and-deepseek-harness-2k2d": {
+    "title": "SuperAgent is live on OpenCode, Codex, Claude Code and DeepSeek Harness",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i": {
     "title": "I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server",
     "platform": "Dev.to #opensource",
@@ -377,11 +479,35 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://dev.to/nour_elimanemazroui_089/20262027-3ljd": {
+    "title": "2026/2027",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/offlinemactools/we-tested-3-local-llms-and-3-python-pdf-libraries-on-50-bank-statements-only-1-of-48-llm-runs-n9o": {
+    "title": "We Tested 3 Local LLMs and 3 Python PDF Libraries on 50 Bank Statements: Only 1 of 48 LLM Runs Reconciled",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/okarin1511/how-do-you-write-a-regression-suite-for-a-tool-that-rewrites-codebases-435n": {
     "title": "How Do You Write a Regression Suite for a Tool That Rewrites Codebases?",
     "platform": "Dev.to #opensource",
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/prabinder_singh/building-hackathonbuddy-a-personalised-way-to-find-hackathons-and-keep-up-with-deadlines-3ci5": {
+    "title": "Building HackathonBuddy: a personalised way to find hackathons and keep up with deadlines",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/prashmaybe/boodoo-v149-mandatory-oauth-audience-email-verification-zero-contrast-violations-dynamic-21ne": {
+    "title": "boodoo v1.4.9: Mandatory OAuth Audience & Email Verification, Zero Contrast Violations & Dynamic Theme Tokens",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://dev.to/priya_sajja_c336921bbda87/one-day-one-team-one-idea-our-ai-hackathon-journey-part-2-3553": {
     "title": "One Day, One Team, One Idea: Our AI Hackathon Journey (Part-2)",
@@ -437,6 +563,12 @@
     "status": "notified",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://dev.to/srinadhtadikonda/in-2027-i-want-to-learn-agentic-ai-want-to-participate-in-hackathons-attend-tecnical-workshops-56c6": {
+    "title": "In 2027 I want to Learn Agentic AI ,Want to Participate in Hackathons ,attend tecnical workshops and seminars",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://dev.to/srishti_pandey_18fdfe4cdf/5-days-one-stray-many-clips-replayed-i-learned-to-test-a-voice-by-listening-to-it-258h": {
     "title": "5 days. One stray \"<\". Many clips replayed. I learned to test a voice by listening to it. @SarvamAI @SarvamForDevs #SarvamYearEndHackathon",
     "platform": "Dev.to #hackathon",
@@ -490,6 +622,12 @@
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/yuvan_shankar/building-a-self-healing-0-contract-decoder-with-parallel-llm-routers-2f02": {
+    "title": "Building a Self-Healing, $0 Contract Decoder with Parallel LLM Routers",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://devnexus-3.devfolio.co": {
     "title": "DevNexus Vidisha",
@@ -797,6 +935,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://hack2027.devfolio.co": {
+    "title": "HACK2027",
+    "platform": "Devfolio",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://hackaday.io/contest/184314-sci-fi-contest": {
     "title": "11.4k 103 7 Design something sci-fi themed, from cosplay or props, to robots or communicators.",
     "platform": "Hackaday",
@@ -917,6 +1061,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://hackathonbuddy.com": {
+    "title": "Show HN: HackathonBuddy – personalised hackathon tracker and daily email",
+    "platform": "Hacker News RSS",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://hackjnu5.devfolio.co": {
     "title": "HackJNU5.0",
     "platform": "Devfolio",
@@ -958,6 +1108,12 @@
     "platform": "MyGov / Innovate India",
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://innovateindia.mygov.in#status-5a66db2e02": {
+    "title": "MyGov / Innovate India — Status Update",
+    "platform": "MyGov / Innovate India",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://innovateindia.mygov.in#status-bca314df9e": {
     "title": "MyGov / Innovate India — Status Update",
@@ -1049,11 +1205,23 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
   },
+  "https://lablab.build/ai-hackathons/year/2026": {
+    "title": "Past Hackathons",
+    "platform": "Lablab.ai",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://learn-specs.devpost.com": {
     "title": "Learn AR with SPECS",
     "platform": "Devpost",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://machineage.devpost.com": {
+    "title": "MACHINE AGE",
+    "platform": "Devpost",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://makeathon-9.devfolio.co": {
     "title": "Makeathon 9.0",
@@ -1721,6 +1889,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576": {
+    "title": "ASTRAVA v2",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973": {
     "title": "Bharat Edge Builders 2027",
     "platform": "Unstop",
@@ -1853,6 +2027,24 @@
     "status": "notified",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124": {
+    "title": "InnovateNSUT'27",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207": {
+    "title": "MockAgent AI Hackathon 2027 – Build, Test & Innovate AI Agents",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321": {
+    "title": "Navonmesh 27",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
+  },
   "https://unstop.com/hackathons/obscura-27-the-astro-club-1894840": {
     "title": "OBSCURA_27",
     "platform": "Unstop",
@@ -1876,6 +2068,12 @@
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017": {
+    "title": "QuillCTF January 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://unstop.com/hackathons/robotic-innovation-challenge-technovation-2027-career-point-cp-university-kota-1906626": {
     "title": "Robotic Innovation Challenge",
@@ -1906,6 +2104,12 @@
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527": {
+    "title": "Tesseract-2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-01T09:59:27Z"
   },
   "https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760": {
     "title": "The Flutter Protocol",
