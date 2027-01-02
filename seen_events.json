@@ -53,6 +53,12 @@
     "status": "notified",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://cobolverse.github.io/blog/posts/2027-01-02-why-we-will-probably-lose-http-arena.html": {
+    "title": "Show HN: We will probably lose the HTTP Arena COBOL hackathon",
+    "platform": "Hacker News RSS",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://code-for-humanity.devpost.com": {
     "title": "Code for Humanity",
     "platform": "Devpost",
@@ -113,6 +119,24 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/altworklab/5-best-free-open-source-alternatives-to-linear-asana-12f": {
+    "title": "5 Best Free Open-Source Alternatives to Linear & Asana",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://dev.to/altworklab/5-best-free-open-source-alternatives-to-perplexity-ai-14hj": {
+    "title": "5 Best Free Open-Source Alternatives to Perplexity AI",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://dev.to/alyghaly2020/i-built-one-link-that-gives-any-ai-agent-hundreds-of-vetted-skills-2oe8": {
+    "title": "I built one link that gives any AI agent hundreds of vetted skills",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/amine280/inside-c2pa-jumbf-audio-headers-why-ffmpeg-mapmetadata-1-still-fails-2026-distributor-ai-4mcf": {
     "title": "Inside C2PA & JUMBF Audio Headers: Why ffmpeg -map_metadata -1 Still Fails 2026 Distributor AI Checks",
     "platform": "Dev.to #opensource",
@@ -130,6 +154,12 @@
     "platform": "Dev.to #hackathon",
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/ayushnawghane/i-open-sourced-3-claude-code-skills-for-designers-and-builders-with-live-demos-28dl": {
+    "title": "I Open-Sourced 3 Claude Code Skills for Designers and Builders (With Live Demos)",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/b1lli/why-running-4-parallel-coding-agents-freezes-your-laptop-and-hits-429s-and-3-stdlib-fixes-47h6": {
     "title": "Why running 4 parallel coding agents freezes your laptop and hits 429s (and 3 stdlib fixes)",
@@ -161,11 +191,23 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:39:33Z"
   },
+  "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-1c9g": {
+    "title": "Hydra: un organism autonom de agenți care se vinde singur — și ce îi lipsește încă",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/bunnysayzzz/email-settings-should-be-dynamic-the-guest-demo-should-still-send-nothing-4if3": {
     "title": "Email settings should be dynamic. The guest demo should still send nothing.",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/by-naim/building-opendatasets-what-i-learned-about-scaling-a-research-dataset-catalog-51kf": {
+    "title": "Building OpenDatasets: What I Learned About Scaling a Research Dataset Catalog",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/caethel/how-i-built-fearless-oracle-solo-with-jetbrains-tools-4kc1": {
     "title": "How I Built Fearless Oracle Solo with JetBrains Tools",
@@ -227,11 +269,23 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/dataforday/why-i-built-162-free-zero-upload-tools-that-run-100-in-the-browser-4dj6": {
+    "title": "Why I built 162 free, zero-upload tools that run 100% in the browser",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/developerz-ai/what-happens-when-an-ai-agent-tries-to-write-to-your-database-1cn6": {
     "title": "What happens when an AI agent tries to write to your database",
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/devteam/congrats-to-decembers-mlh-x-dev-writing-challenge-winner-43in": {
+    "title": "Congrats to December's MLH x DEV Writing Challenge Winner!",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/devvisshuuu/hacktoberfest-2026-i-built-a-study-buddy-for-a-friend-two-other-ai-projects-hcn": {
     "title": "Hacktoberfest 2026: I Built a Study Buddy for a Friend & Two Other AI Projects!",
@@ -244,6 +298,12 @@
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/elenaweber754/hand-translating-stored-access-fields-into-the-monkeyai-model-editor-hlg": {
+    "title": "Hand-Translating Stored Access Fields Into the MonkeyAI Model Editor",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/euk_ela_a3e7ed01aa3f7314e/opencode-270-removed-webfetch-check-these-three-permissions-before-upgrading-21g8": {
     "title": "OpenCode 2.7.0 Removed webfetch — Check These Three Permissions Before Upgrading",
@@ -287,6 +347,12 @@
     "status": "filtered_out",
     "first_seen": "2027-01-01T09:59:27Z"
   },
+  "https://dev.to/hafizibrahimsuriya/building-a-small-team-developers-vibe-coders-for-hackathons-1f63": {
+    "title": "Building a small team: Developers / Vibe Coders for hackathons",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/hasnain_ahmed/-39lk": {
     "title": "..",
     "platform": "Dev.to #hackathon",
@@ -322,6 +388,12 @@
     "platform": "Dev.to #opensource",
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/jhparmar/edge-ai-tiny-battery-wearables-at-ces-2027-80-on-device-by-2032-jan-2-2027-7-pm-ist-ab3": {
+    "title": "Edge AI & Tiny-Battery Wearables at CES 2027: 80% On-Device by 2032 (Jan 2, 2027 · 7 PM IST)",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/jitesh778/convergence2k27-a-new-opportunity-to-grow-15mn": {
     "title": "Convergence2K27 –A New Opportunity to Grow",
@@ -413,6 +485,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/mobil3/hackathon-judging-criteria-a-rubric-you-can-copy-3n47": {
+    "title": "Hackathon Judging Criteria: A Rubric You Can Copy",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/mobil3/what-a-hackathon-really-costs-line-by-line-27nf": {
     "title": "What a hackathon really costs, line by line",
     "platform": "Dev.to #hackathon",
@@ -497,11 +575,23 @@
     "status": "notified",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://dev.to/oscarandersson418/before-removing-a-group-grant-check-who-loses-their-only-path-3n80": {
+    "title": "Before Removing a Group Grant, Check Who Loses Their Only Path",
+    "platform": "Dev.to #opensource",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/prabinder_singh/building-hackathonbuddy-a-personalised-way-to-find-hackathons-and-keep-up-with-deadlines-3ci5": {
     "title": "Building HackathonBuddy: a personalised way to find hackathons and keep up with deadlines",
     "platform": "Dev.to #hackathon",
     "status": "notified",
     "first_seen": "2027-01-01T09:59:27Z"
+  },
+  "https://dev.to/prashantdev13/looking-for-dev-friends-to-build-debug-and-team-up-for-hackathons-3c43": {
+    "title": "Looking for dev friends to build, debug, and team up for hackathons",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/prashmaybe/boodoo-v149-mandatory-oauth-audience-email-verification-zero-contrast-violations-dynamic-21ne": {
     "title": "boodoo v1.4.9: Mandatory OAuth Audience & Email Verification, Zero Contrast Violations & Dynamic Theme Tokens",
@@ -545,6 +635,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://dev.to/sandesh_pathak/aaaaaaa-2eee": {
+    "title": "aaaaaaa",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://dev.to/shaik_jouzia_afreen_h/mlh-x-dev-writing-challenege-3m3f": {
     "title": "MLH X DEV Writing Challenege",
     "platform": "Dev.to #hackathon",
@@ -556,6 +652,12 @@
     "platform": "Dev.to #opensource",
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
+  },
+  "https://dev.to/smilinrobin/the-page-said-booked-the-database-disagreed-1g58": {
+    "title": "The page said Booked. The database disagreed.",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/sree_jith/can-you-break-our-nodejs-ssrf-guard-multi-tenant-auth-open-security-review-for-agentguard-mcp-5b05": {
     "title": "Can You Break Our Node.js SSRF Guard & Multi-Tenant Auth? (Open Security Review for AgentGuard MCP v4.0.0)",
@@ -586,6 +688,18 @@
     "platform": "Dev.to #hackathon",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dev.to/sumedhlokhande/i-built-virtax-py-test-python-programs-for-virtax-without-a-server-569n": {
+    "title": "I Built virtax-py: Test Python Programs for virtax Without a Server",
+    "platform": "Dev.to #hackathon",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://dev.to/tibab/i-got-disappointed-by-the-nasa-space-apps-challenge-7he": {
+    "title": "I got disappointed by the NASA Space Apps Challenge",
+    "platform": "Dev.to #hackathon",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dev.to/upayan/we-built-unisolve-all-your-competitive-programming-stats-in-one-self-hosted-dashboard-2h5j": {
     "title": "We built UniSolve: all your competitive programming stats in one self-hosted dashboard",
@@ -629,6 +743,12 @@
     "status": "notified",
     "first_seen": "2027-01-01T09:59:27Z"
   },
+  "https://dev.to/zolamwangi199/why-two-monkeyai-access-records-diff-to-nothing-in-the-model-editor-4c8b": {
+    "title": "Why Two MonkeyAI Access Records Diff to Nothing in the Model Editor",
+    "platform": "Dev.to #opensource",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://devnexus-3.devfolio.co": {
     "title": "DevNexus Vidisha",
     "platform": "Devfolio",
@@ -640,6 +760,12 @@
     "platform": "DoraHacks",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://dorahacks.io/hackathon/break-and-build-swades": {
+    "title": "Xerv Research Ongoing 88 days left Break & Build Swades v0.1.0 Virtual AI Agents Python MCP Computer Use Red Teaming Open Source Automation ",
+    "platform": "DoraHacks",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://dorahacks.io/hackathon/bytex-trading-engine": {
     "title": "Bytex Ongoing 7 days left 319 Bytex Open-Source Trading Engine Hackathon Virtual Open Source Trading Crypto Backtesting Quant Good First Iss",
@@ -1487,6 +1613,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T04:37:29Z"
   },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLUVRLUh1QmxZVzRsRU5EcjNrWTZfVXdobWNsd2s4Vlpla194VGZkcmlNOUJJWldWSGpVNUxXd29SSjJxVFVxQW14T1N3bG1QU3E0a3FCbWs3aDhxd241aXB6SHc5V2RsUWpJMXFOSGk5R050cjEtUDJXZnhLUXh0MFFEdlhFQWRYTmxjY3dPV0lHQVlTMzJ0TTVoUklwdHlpeVFV": {
+    "title": "Toronto Physical AI Hackathon - Superpower Daily",
+    "platform": "Google News (AI Hackathons)",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNG9FNkZ1VWxua2NGWE0tNWtqanJkRXN5R0ZsaFdKMGFEREN4aC04dDBqLUZlUWV2U0lEZUozWW5EbDJHSWFtOXozVWpkaDI3dm5vTDlFLWgzRExIeElMdXZfbkZMemF6X1k2Q0hwTHpibG1jUDZTbEJqZkg3OTItNU1NSy1ySkhGdE5xLVBqN1JvWkN3X2ZkcmdkY3k0V3ppdlhzNg": {
     "title": "TIL about hackathons for jobs. Thoughts? Is it worth participating in? - Reddit",
     "platform": "Reddit r/hackathons",
@@ -1624,6 +1756,12 @@
     "platform": "Google News (AI Hackathons)",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWx2X2lDLUxzXzRiSlJtNFB6M3FwWDdUQ1pUUV8zOTlENGY1RGcyeXpLMGh6R1l3ZlVWcVBmeS1wZFJBV09wRng5bkhKb3dIWndkUjN6MEdzaUoyTldBdlFTSm9yZnA4N2pqUUt3UmRiU3lINFA0LW4yaFJleTN1RzVjb1JMank1MVlmTUtsR2ZTQTRzRTZVbVI3RzE5ZzAxUHpSMks0ZkQyREdBbFE1STVNbFg1NnZ2MjIw": {
+    "title": "Everbridge Unveils Agentic GSOC, the Future of Security Operations - 巴士的報",
+    "platform": "Google News (OS Programs)",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVExyOEl3emQ1SGxFb2tCNWl2cU5veURuRFhIY2hyYnlPdFdSbzhYUGFuZ1pJQkpERUdMWDVzVlM2eVR2UXlkbzFONXF0QVJESlh5ZzBXZFZ2eGdFREtRUW9kTmloSUZ4NlVYOUtBQ1p5Y3phYWZUR3gtcm4yakJRVU9TUnluSjUtRlpSRHE1bDhVZzNaRDBQM0tzMTlvV3Z2a3M1S3dlZ3E3dFhhX21icU45cjBSMkJjSFJzeG5kNA": {
     "title": "Everbridge Unveils Agentic GSOC, the Future of Security Operations - Business Wire",
@@ -1901,17 +2039,41 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304": {
+    "title": "BIRTS INNOVATE 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296": {
+    "title": "BLIND 30 | VEKTO ’27 × OSEN Tech Fest",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/build-a-bot-40-parsec-70-indian-institute-of-technology-iit-dharwad-1877443": {
     "title": "Build a Bot 4.0",
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/build-with-adaption-national-institute-of-technology-nit-delhi-1911508": {
+    "title": "BUILD WITH ADAPTION",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/build-with-ai-hackahton-product-space-1901533": {
     "title": "Build with AI Hackahton",
     "platform": "Unstop",
     "status": "notified",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297": {
+    "title": "CLONE 5 | VEKTO ’27 × OSEN Tech Fest",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725": {
     "title": "Code Club Online Assessment (FY)",
@@ -1943,6 +2105,12 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377": {
+    "title": "DAWN 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/devhack-80-parsec-70-iit-dharwad-1881869": {
     "title": "DevHack 8.0",
     "platform": "Unstop",
@@ -1961,11 +2129,41 @@
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
   },
+  "https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911": {
+    "title": "Echelon 2.0 AIxCyberSecurity Hackathon",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://unstop.com/hackathons/forge-a-thon-e-summit-2027-iiitn-1910858": {
+    "title": "Forge-A-Thon",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873": {
     "title": "Grand Hackathon – Technovation 2027",
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294": {
+    "title": "HACK 60 | VEKTO ’27 × OSEN Tech Fest",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://unstop.com/hackathons/hack-heist-30-meerut-institute-of-engineering-technology-miet-in-meerut-uttar-pradesh-1903749": {
+    "title": "HACK HEIST 3.0",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868": {
+    "title": "Hack With Mumbai 4.0",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191": {
     "title": "Hack Your Path 8.0",
@@ -2009,6 +2207,12 @@
     "status": "notified",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309": {
+    "title": "HackXetra | TechXetra 2027 x Tezpur University",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/ideathon-skill-learners-1896177": {
     "title": "Ideathon",
     "platform": "Unstop",
@@ -2039,6 +2243,12 @@
     "status": "notified",
     "first_seen": "2027-01-01T09:59:27Z"
   },
+  "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340": {
+    "title": "National Space Hackathon 2027",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321": {
     "title": "Navonmesh 27",
     "platform": "Unstop",
@@ -2063,11 +2273,29 @@
     "status": "filtered_out",
     "first_seen": "2026-12-31T09:41:49Z"
   },
+  "https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299": {
+    "title": "PROMPT TO PIXEL | VEKTO ’27 × OSEN Tech Fest",
+    "platform": "Unstop",
+    "status": "filtered_out",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
+  "https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-software-development-challenge-jadavpur-university-kolkata-1910706": {
+    "title": "PROMPT TO PRODUCT 2K27 – AI-Assisted Software Development Challenge",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
+  },
   "https://unstop.com/hackathons/prompt-to-prototype-hackathon-product-space-1901539": {
     "title": "Prompt to Prototype Hackathon",
     "platform": "Unstop",
     "status": "filtered_out",
     "first_seen": "2026-12-30T03:25:35Z"
+  },
+  "https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958": {
+    "title": "PU Code Hackathon 4.0 | ₹3 Lakh Prize Pool",
+    "platform": "Unstop",
+    "status": "notified",
+    "first_seen": "2027-01-02T09:28:00Z"
   },
   "https://unstop.com/hackathons/quillctf-january-2027-quillaudits-1907017": {
     "title": "QuillCTF January 2027",
